@@ -9,6 +9,7 @@ const CSS = `<style>
 const JS = `<script>(function(){try{
 var BRAND=${JSON.stringify(BRAND)},TEL=${JSON.stringify(TEL)};
 function wa(t){return "https://wa.me/"+TEL+"?text="+encodeURIComponent(t);}
+function apply(){
 document.querySelectorAll(".card").forEach(function(card){
  if(card.getAttribute("data-ord")||card.querySelector(".ord"))return;card.setAttribute("data-ord","1");
  var img=card.querySelector(".ch img");
@@ -37,6 +38,10 @@ document.querySelectorAll("td.sizes").forEach(function(td){
   return line+b;
  }).join("<br>");
 });
+}
+apply();setTimeout(apply,400);setTimeout(apply,1200);setTimeout(apply,2500);
+window.addEventListener("load",apply);
+try{new MutationObserver(function(){clearTimeout(window.__ordT);window.__ordT=setTimeout(apply,250);}).observe(document.body,{childList:true,subtree:true});}catch(e){}
 }catch(e){}})();</script>`;
 
 export async function onRequest(context) {
