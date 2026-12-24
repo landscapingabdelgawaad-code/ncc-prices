@@ -1,5 +1,6 @@
 const BRAND = "مشتل الشروق النموذجي (NCC)";
 const TEL = "201080703003";
+const ORDER_TEL = "201014822210";
 
 const CSS = `<style>
 .ordb{display:inline-block;background:#0f6b3f;color:#fff;border-radius:7px;padding:2px 8px;font-size:11px;text-decoration:none;margin:2px 4px;white-space:nowrap}
@@ -7,8 +8,8 @@ const CSS = `<style>
 </style>`;
 
 const JS = `<script>(function(){try{
-var BRAND=${JSON.stringify(BRAND)},TEL=${JSON.stringify(TEL)};
-function wa(t){return "https://wa.me/"+TEL+"?text="+encodeURIComponent(t);}
+var BRAND=${JSON.stringify(BRAND)},TEL=${JSON.stringify(TEL)},ORDER_TEL=${JSON.stringify(ORDER_TEL)};
+function wa(t,isOrder){return "https://wa.me/"+(isOrder?ORDER_TEL:TEL)+"?text="+encodeURIComponent(t);}
 function apply(){
 document.querySelectorAll(".card").forEach(function(card){
  if(card.getAttribute("data-ord")||card.querySelector(".ord"))return;card.setAttribute("data-ord","1");
@@ -23,7 +24,7 @@ document.querySelectorAll(".card").forEach(function(card){
   var col=card.getAttribute("data-selected-color");
   var b=document.createElement("a");b.className="ordb";b.target="_blank";b.rel="noopener";
   b.textContent=has?"اطلب على واتساب":"استفسار";
-  b.href=wa(has?("السلام عليكم، عايز أطلب من "+BRAND+": "+name+" — "+sizeTxt+" — "+priceTxt+(col?" — اللون: "+col:"")):("السلام عليكم، عايز أعرف سعر "+name+" — "+sizeTxt));
+  b.href=wa(has?("السلام عليكم، عايز أطلب من "+BRAND+": "+name+" — "+sizeTxt+" — "+priceTxt+(col?" — اللون: "+col:"")):("السلام عليكم، عايز أعرف سعر "+name+" — "+sizeTxt),has);
   rw.appendChild(b);
  });
 });
@@ -34,7 +35,7 @@ document.querySelectorAll("td.sizes").forEach(function(td){
   if(!line.trim())return line;
   var plain=line.replace(/<[^>]+>/g," ").replace(/\\s+/g," ").trim();
   var has=/([\\d,]{3,})\\s*ج\\.م/.test(plain);
-  var b=' <a class="ordb" target="_blank" rel="noopener" href="'+wa(has?("السلام عليكم، عايز أطلب من "+BRAND+": "+name+" — "+plain):("السلام عليكم، عايز أعرف سعر "+name+" — "+plain))+'">'+(has?"اطلب":"استفسار")+'</a>';
+  var b=' <a class="ordb" target="_blank" rel="noopener" href="'+wa(has?("السلام عليكم، عايز أطلب من "+BRAND+": "+name+" — "+plain):("السلام عليكم، عايز أعرف سعر "+name+" — "+plain),has)+'">'+(has?"اطلب":"استفسار")+'</a>';
   return line+b;
  }).join("<br>");
 });
