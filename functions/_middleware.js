@@ -30,10 +30,10 @@ document.querySelectorAll(".card").forEach(function(card){
 document.querySelectorAll("td.sizes").forEach(function(td){
  if(td.getAttribute("data-ord"))return;td.setAttribute("data-ord","1");
  var st=td.parentNode.querySelector("strong"),name=st?st.textContent.trim():"";
- td.innerHTML=td.innerHTML.split(/<br\s*\/?>/i).map(function(line){
+ td.innerHTML=td.innerHTML.split(/<br\\s*\\/?>/i).map(function(line){
   if(!line.trim())return line;
-  var plain=line.replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
-  var has=/([\d,]{3,})\s*ج\.م/.test(plain);
+  var plain=line.replace(/<[^>]+>/g," ").replace(/\\s+/g," ").trim();
+  var has=/([\\d,]{3,})\\s*ج\\.م/.test(plain);
   var b=' <a class="ordb" target="_blank" rel="noopener" href="'+wa(has?("السلام عليكم، عايز أطلب من "+BRAND+": "+name+" — "+plain):("السلام عليكم، عايز أعرف سعر "+name+" — "+plain))+'">'+(has?"اطلب":"استفسار")+'</a>';
   return line+b;
  }).join("<br>");
