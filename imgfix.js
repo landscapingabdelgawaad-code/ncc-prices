@@ -46,7 +46,7 @@
     for (var i = 0; i < cards.length; i++) {
       var card = cards[i];
       var ch = card.querySelector(".ch");
-      if (!ch || ch.querySelector("img")) continue;
+      if (!ch) continue;
       var nm = card.querySelector(".nm");
       if (!nm) continue;
       var name = (nm.textContent || "").trim();
@@ -54,11 +54,19 @@
       if (!e) continue;
       if (O[name]) {
         var ex = ch.querySelector("img");
-        if (ex) { ex.src = url(e.f); ex.alt = name; }
-        var g = ch.querySelector("img.gi");
-        if (g) { g.src = url(e.f); g.setAttribute("data-credit", "File:" + e.f + " · " + e.c + " · Wikimedia Commons · " + e.s); }
+        if (ex && ex.getAttribute("data-ovr") !== "1") {
+          ex.setAttribute("data-ovr", "1");
+          ex.src = url(e.f);
+          ex.alt = name;
+        }
+        var g0 = ch.querySelector("img.gi");
+        if (g0) {
+          g0.src = url(e.f);
+          g0.setAttribute("data-credit", "File:" + e.f + " · " + e.c + " · Wikimedia Commons · " + e.s);
+        }
         continue;
       }
+      if (ch.querySelector("img")) continue;
       var img = document.createElement("img");
       img.src = url(e.f);
       img.alt = name;
