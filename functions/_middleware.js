@@ -45,15 +45,27 @@ window.addEventListener("load",apply);
 try{new MutationObserver(function(){clearTimeout(window.__ordT);window.__ordT=setTimeout(apply,250);}).observe(document.body,{childList:true,subtree:true});}catch(e){}
 }catch(e){}})();</script>`;
 
+const FOOT = `<style>
+#nccship{margin:26px 0 0;padding:14px 16px;border-top:1px solid #dfe8e0;background:#fff;text-align:center;font-size:13.5px;line-height:2}
+#nccship a{color:#1F7939;text-decoration:none;font-weight:700;margin:0 6px;display:inline-block}
+#nccship a:hover{text-decoration:underline}
+#nccship .sep{color:#9db3a4}
+</style>
+<div id="nccship"><a href="/shipping.html">سياسة الشحن والتوصيل</a><span class="sep">·</span><a href="https://ncc-plants-chat-v2.pages.dev">دليل النباتات — اسأل عن نباتك</a></div>
+<script>(function(){try{var n=document.querySelector("nav.sections");if(n&&!n.querySelector('a[href="/shipping.html"]')){var a=document.createElement("a");a.href="/shipping.html";a.textContent="سياسة الشحن والتوصيل";n.appendChild(a);}}catch(e){}})();</script>`;
+
 export async function onRequest(context) {
   const res = await context.next();
   try {
     const ct = res.headers.get("content-type") || "";
     if (!ct.includes("text/html")) return res;
     let html = await res.text();
-    if (html.indexOf("class=\"ordb\"") !== -1) return new Response(html, res);
     if (html.indexOf("</body>") === -1) return new Response(html, res);
-    html = html.replace("</body>", CSS + JS + "</body>");
+    let add = "";
+    if (html.indexOf("class=\"ordb\"") === -1) add += CSS + JS;
+    if (html.indexOf("id=\"nccship\"") === -1) add += FOOT;
+    if (!add) return new Response(html, res);
+    html = html.replace("</body>", add + "</body>");
     const h = new Headers(res.headers);
     h.delete("content-length");
     return new Response(html, { status: res.status, headers: h });
