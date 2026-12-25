@@ -39,7 +39,7 @@ nav.sections a{display:inline-block;margin:4px 6px 4px 0;padding:6px 10px;border
 <a class="ncccalc-btn" id="ncccalcWa" href="#" target="_blank" rel="noopener">ابعت الحسبة على واتساب</a>
 <a class="ncccalc-btn ncccalc-ghost" href="/s/lawn.html">شوف قسم المسطحات الخضراء</a>
 </div>
-<p class="ncccalc-note">السعر للمتر المربع، والحسبة تقديرية. بنأكد المقاس والتوفر والتوصيل معاك قبل التنفيذ.</p>
+<p class="ncccalc-note">السعر للمتر المربع، والكمية بتشمل نسبة هالك بسيطة (5%). اللفة التقديرية 0.5 م²، والحسبة تقديرية — بنأكد المقاس والتوفر والتوصيل معاك قبل التنفيذ.</p>
 </section>
 <style>
 .ncccalc{margin:18px 0 10px;padding:18px;border:1px solid rgba(158,214,190,.22);border-radius:16px;background:linear-gradient(180deg,#0d241c,#08160f)}
@@ -100,9 +100,9 @@ function calc(){
  var o=opts[parseInt(sel.value,10)||0],l=num(L.value),w=num(W.value);
  var area=(l>0&&w>0)?Math.round(l*w*10)/10:num(A.value);
  if(!o||!(area>0)){out.innerHTML='<p class="ncccalc-hint">اكتب الطول والعرض، أو المساحة على طول.</p>';wa.href="#";return;}
- var cost=Math.round(area*o.price);
- out.innerHTML='<div class="ncccalc-cell"><span>المساحة</span><b>'+fmt(area)+'</b><small>م²</small></div><div class="ncccalc-cell ncccalc-cost"><span>السعر التقديري</span><b>'+fmt(cost)+'</b><small>جنيه</small></div><p class="ncccalc-qty">الكمية: '+fmt(area)+' متر مربع</p>';
- var msg="السلام عليكم، حسبة نجيل من موقع "+BRAND+":\nالنوع: "+o.label+" ("+o.price+" جنيه للمتر)\nالمساحة: "+fmt(area)+" متر مربع\nالسعر التقديري: "+fmt(cost)+" جنيه\nعايز أتأكد من التوفر والمقاس.";
+ var qty=Math.round(area*1.05*10)/10;var rolls=Math.ceil(qty/0.5);var cost=Math.round(qty*o.price);
+ out.innerHTML='<div class="ncccalc-cell"><span>المساحة</span><b>'+fmt(area)+'</b><small>م²</small></div><div class="ncccalc-cell"><span>الكمية المطلوبة (مع هالك 5%)</span><b>'+fmt(qty)+'</b><small>م²</small></div><div class="ncccalc-cell"><span>لفات تقديرية</span><b>'+rolls+'</b><small>لفة</small></div><div class="ncccalc-cell ncccalc-cost"><span>السعر التقديري</span><b>'+fmt(cost)+'</b><small>جنيه</small></div><p class="ncccalc-qty">الكمية المطلوبة '+fmt(qty)+' م² بعد هالك 5% (~'+rolls+' لفة تقديرية، اللفة 0.5 م²)</p>';
+ var msg="السلام عليكم، حسبة نجيل من موقع "+BRAND+":\nالنوع: "+o.label+" ("+o.price+" جنيه للمتر)\nالمساحة: "+fmt(area)+" متر مربع\nالكمية المطلوبة (مع هالك 5%): "+fmt(qty)+" م² (~"+rolls+" لفة)\nالسعر التقديري: "+fmt(cost)+" جنيه\nعايز أتأكد من التوفر والمقاس.";
  wa.href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg);
 }
 [sel,L,W,A].forEach(function(el){el.addEventListener("input",calc);el.addEventListener("change",calc);});
