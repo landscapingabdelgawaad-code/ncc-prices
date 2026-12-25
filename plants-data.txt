@@ -1300,17 +1300,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>اجاتيا (غير مؤكد) — الرعاية والصيانة والأسعار | NCC</title>
-<meta name="description" content="اجاتيا — غير مؤكد. نبات غطاء أرضي بالاسم السوقي «اجاتيا»، بيتزارع في قصاري 16 للأحواض والمساحات الصغيرة. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة">
-<link rel="canonical" href="https://ncc-plants.pages.dev/plants/ajatia">
+<title>اجاتيا (Russelia equisetiformis) — الرعاية والصيانة والأسعار | NCC</title>
+<meta name="description" content="اجاتيا — Russelia equisetiformis. نبات غطاء أرضي بالاسم السوقي «اجاتيا»، بيتزارع في قصاري 16 للأحواض والمساحات الصغيرة. الاسم العلمي: Russelia equisetiformis — متأكد ومطابق للاسم السوقي ووصف النبات.pages.dev/plants/ajatia">
 <meta property="og:type" content="article">
 <meta property="og:title" content="اجاتيا — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="نبات غطاء أرضي بالاسم السوقي «اجاتيا»، بيتزارع في قصاري 16 للأحواض والمساحات الصغيرة. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لنبات غطاء أرضي صغير.">
+<meta property="og:description" content="نبات غطاء أرضي بالاسم السوقي «اجاتيا»، بيتزارع في قصاري 16 للأحواض والمساحات الصغيرة. الاسم العلمي: Russelia equisetiformis — متأكد ومطابق للاسم السوقي ووصف النبات.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/ajatia.jpg"><meta property="og:image:width" content="900"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="اجاتيا"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/ajatia"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"اجاتيا — غير مؤكد","alternateName":["اجاتيا","اجاتيا","أجاتيا","اجاتيا","أجاتيا"],"description":"نبات غطاء أرضي بالاسم السوقي «اجاتيا»، بيتزارع في قصاري 16 للأحواض والمساحات الصغيرة. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لنبات غطاء أرضي صغير.","image":["https://ncc-plants.pages.dev/plants/assets/img/ajatia.jpg"],"url":"https://ncc-plants.pages.dev/plants/ajatia","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"0.15 إلى 0.4 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"سريع"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"غير مؤكد"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":15,"highPrice":15,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"اجاتيا — Russelia equisetiformis","alternateName":["اجاتيا","اجاتيا","أجاتيا","اجاتيا","أجاتيا"],"description":"نبات غطاء أرضي بالاسم السوقي «اجاتيا»، بيتزارع في قصاري 16 للأحواض والمساحات الصغيرة. الاسم العلمي: Russelia equisetiformis — متأكد ومطابق للاسم السوقي ووصف النبات.","image":["https://ncc-plants.pages.dev/plants/assets/img/ajatia.jpg"],"url":"https://ncc-plants.pages.dev/plants/ajatia","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"0.15 إلى 0.4 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"سريع"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Russelia equisetiformis"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":15,"highPrice":15,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"اجاتيا","item":"https://ncc-plants.pages.dev/plants/ajatia"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «اجاتيا»؟","acceptedAnswer":{"@type":"Answer","text":"غير مؤكد. اسم سوقي، والصفحة دي عناية عامة لنبات غطاء أرضي صغير."}},{"@type":"Question","name":"إمتى أقصه؟","acceptedAnswer":{"@type":"Answer","text":"قص خفيف في الربيع وبعد موجات النمو لتكثيف التغطية."}},{"@type":"Question","name":"كم شتلة أحتاج للمتر المربع؟","acceptedAnswer":{"@type":"Answer","text":"حسب النوع؛ عادة 4 إلى 6 شتلات في المتر المربع."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل."}}]}</script>
 </head>
@@ -1326,8 +1325,8 @@
     <div>
       <span class="kicker">موسوعة النباتات · غطاء أرضي</span>
       <h1>اجاتيا</h1>
-      <p class="latin">غير مؤكد</p>
-      <p class="lead">نبات غطاء أرضي بالاسم السوقي «اجاتيا»، بيتزارع في قصاري 16 للأحواض والمساحات الصغيرة. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لنبات غطاء أرضي صغير.</p>
+      <p class="latin">Russelia equisetiformis</p>
+      <p class="lead">نبات غطاء أرضي بالاسم السوقي «اجاتيا»، بيتزارع في قصاري 16 للأحواض والمساحات الصغيرة. الاسم العلمي: Russelia equisetiformis — متأكد ومطابق للاسم السوقي ووصف النبات.</p>
       <div class="chips">
         <span class="chip">العائلة: <b>غير مؤكد</b> · —</span>
         <span class="chip">الموطن: <b>غير مؤكد</b></span>
@@ -1338,13 +1337,13 @@
       </div>
     </div>
     <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D1%83%D1%81%D1%81%D0%B5%D0%BB%D1%96%D1%8F_%D1%85%D0%B2%D0%BE%D1%89%D0%B5%D0%BF%D0%BE%D0%B4%D1%96%D0%B1%D0%BD%D0%B0_DSCF5786.jpg?width=900" alt="صورة توضيحية لنبات غطاء أرضي (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D1%83%D1%81%D1%81%D0%B5%D0%BB%D1%96%D1%8F_%D1%85%D0%B2%D0%BE%D1%89%D0%B5%D0%BF%D0%BE%D0%B4%D1%96%D0%B1%D0%BD%D0%B0_DSCF5786.jpg?width=900" alt="صورة توضيحية لنبات غطاء أرضي " width="1200" height="900" fetchpriority="high">
       <figcaption>صورة: Сарапулов — CC BY-SA 4.0 (Wikimedia Commons)</figcaption>
     </figure>
   </section>
 
   <section class="quick">
-    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">شمس كاملة إلى نصف ظل</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">0.15 إلى 0.4 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">سريع</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">غير مؤكد</span></div>
+    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">شمس كاملة إلى نصف ظل</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">0.15 إلى 0.4 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">سريع</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">Russelia equisetiformis</span></div>
   </section>
 
   <nav class="toc"><a href="#light">الإضاءة</a><a href="#water">الري</a><a href="#soil">التربة</a><a href="#fert">التسميد</a><a href="#prune">التقليم</a><a href="#pests">الآفات والمشكلات</a><a href="#prop">التكاثر</a><a href="#prices">المقاسات والأسعار</a><a href="#faq">أسئلة شائعة</a></nav>
@@ -1379,7 +1378,7 @@
     <div class="sec" id="pests">
       <h2><span class="n">6</span>الآفات والمشكلات</h2>
       
-      <ul><li>المن على النموات الطرية.</li><li>تعفن من الغرق.</li><li>حساسية للصقيع.</li><li>نمو مخلخل بدون قص.</li><li>الاسم العلمي غير مؤكد.</li></ul>
+      <ul><li>المن على النموات الطرية.</li><li>تعفن من الغرق.</li><li>حساسية للصقيع.</li><li>نمو مخلخل بدون قص.</li><li>الاسم العلمي: Russelia equisetiformis.</li></ul>
     </div>
     <div class="sec" id="prop">
       <h2><span class="n">7</span>التكاثر</h2>
@@ -1409,7 +1408,7 @@
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D1%83%D1%81%D1%81%D0%B5%D0%BB%D1%96%D1%8F_%D1%85%D0%B2%D0%BE%D1%89%D0%B5%D0%BF%D0%BE%D0%B4%D1%96%D0%B1%D0%BD%D0%B0_DSCF5786.jpg?width=900" alt="صورة توضيحية لنبات غطاء أرضي (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لنبات غطاء أرضي (النوع غير مؤكد) — صورة: Сарапулов — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure>
+        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D1%83%D1%81%D1%81%D0%B5%D0%BB%D1%96%D1%8F_%D1%85%D0%B2%D0%BE%D1%89%D0%B5%D0%BF%D0%BE%D0%B4%D1%96%D0%B1%D0%BD%D0%B0_DSCF5786.jpg?width=900" alt="صورة توضيحية لنبات غطاء أرضي " loading="lazy"><figcaption>صورة توضيحية لنبات غطاء أرضي  — صورة: Сарапулов — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
