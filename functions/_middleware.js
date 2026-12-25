@@ -54,6 +54,8 @@ const FOOT = `<style>
 <div id="nccship"><a href="/shipping.html">سياسة الشحن والتوصيل</a><span class="sep">·</span><a href="https://ncc-plants-chat-v2.pages.dev">دليل النباتات — اسأل عن نباتك</a></div>
 <script>(function(){try{var n=document.querySelector("nav.sections");if(n&&!n.querySelector('a[href="/shipping.html"]')){var a=document.createElement("a");a.href="/shipping.html";a.textContent="سياسة الشحن والتوصيل";n.appendChild(a);}}catch(e){}})();</script>`;
 
+const IMGFIX = `<script id="nccimgfix" src="/imgfix.js" defer></script>`;
+
 export async function onRequest(context) {
   const res = await context.next();
   try {
@@ -64,6 +66,7 @@ export async function onRequest(context) {
     let add = "";
     if (html.indexOf("class=\"ordb\"") === -1) add += CSS + JS;
     if (html.indexOf("id=\"nccship\"") === -1) add += FOOT;
+    if (html.indexOf("id=\"nccimgfix\"") === -1) add += IMGFIX;
     if (!add) return new Response(html, res);
     html = html.replace("</body>", add + "</body>");
     const h = new Headers(res.headers);
