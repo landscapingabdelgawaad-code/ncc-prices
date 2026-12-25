@@ -3207,7 +3207,7 @@
         <a class="btn btn-ghost" href="https://wa.me/201080703003">اسأل على واتساب</a>
       </div>
     </div>
-    <figure class="hero-media"><div style="padding:24px;border:1px dashed #6b7f74;border-radius:12px;color:#cfe3d8;text-align:center;font-size:15px">لسه مفيش صورة مؤكدة للنبات ده<br><span style="opacity:.75">الاسم العلمي مش متأكد، وصورة غلط أسوأ من مفيش صورة</span></div></figure>
+    <figure class="hero-media"><div style="padding:24px;border:1px dashed #8fa39a;border-radius:12px;color:#2f3b36;text-align:center;font-size:15px">لسه مفيش صورة مؤكدة للنبات ده<br><span style="opacity:.75">الاسم العلمي مش متأكد، وصورة غلط أسوأ من مفيش صورة</span></div></figure>
   </section>
 
   <section class="quick">
@@ -17459,7 +17459,7 @@
         <a class="btn btn-ghost" href="https://wa.me/201080703003">اسأل على واتساب</a>
       </div>
     </div>
-    <figure class="hero-media"><div style="padding:24px;border:1px dashed #6b7f74;border-radius:12px;color:#cfe3d8;text-align:center;font-size:15px">لسه مفيش صورة مؤكدة للنبات ده<br><span style="opacity:.75">الاسم العلمي مش متأكد، وصورة غلط أسوأ من مفيش صورة</span></div></figure>
+    <figure class="hero-media"><div style="padding:24px;border:1px dashed #8fa39a;border-radius:12px;color:#2f3b36;text-align:center;font-size:15px">لسه مفيش صورة مؤكدة للنبات ده<br><span style="opacity:.75">الاسم العلمي مش متأكد، وصورة غلط أسوأ من مفيش صورة</span></div></figure>
   </section>
 
   <section class="quick">
@@ -18319,7 +18319,7 @@
         <a class="btn btn-ghost" href="https://wa.me/201080703003">اسأل على واتساب</a>
       </div>
     </div>
-    <figure class="hero-media"><div style="padding:24px;border:1px dashed #6b7f74;border-radius:12px;color:#cfe3d8;text-align:center;font-size:15px">لسه مفيش صورة مؤكدة للنبات ده<br><span style="opacity:.75">الاسم العلمي مش متأكد، وصورة غلط أسوأ من مفيش صورة</span></div></figure>
+    <figure class="hero-media"><div style="padding:24px;border:1px dashed #8fa39a;border-radius:12px;color:#2f3b36;text-align:center;font-size:15px">لسه مفيش صورة مؤكدة للنبات ده<br><span style="opacity:.75">الاسم العلمي مش متأكد، وصورة غلط أسوأ من مفيش صورة</span></div></figure>
   </section>
 
   <section class="quick">
@@ -38761,7 +38761,7 @@
         <a class="btn btn-ghost" href="https://wa.me/201080703003">اسأل على واتساب</a>
       </div>
     </div>
-    <figure class="hero-media"><div style="padding:24px;border:1px dashed #6b7f74;border-radius:12px;color:#cfe3d8;text-align:center;font-size:15px">لسه مفيش صورة مؤكدة للنبات ده<br><span style="opacity:.75">الاسم العلمي مش متأكد، وصورة غلط أسوأ من مفيش صورة</span></div></figure>
+    <figure class="hero-media"><div style="padding:24px;border:1px dashed #8fa39a;border-radius:12px;color:#2f3b36;text-align:center;font-size:15px">لسه مفيش صورة مؤكدة للنبات ده<br><span style="opacity:.75">الاسم العلمي مش متأكد، وصورة غلط أسوأ من مفيش صورة</span></div></figure>
   </section>
 
   <section class="quick">
