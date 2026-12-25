@@ -3207,10 +3207,6 @@
         <a class="btn btn-ghost" href="https://wa.me/201080703003">اسأل على واتساب</a>
       </div>
     </div>
-    <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Geranium_x_cantabrigiense_'Karmina'_6_2021_Geranium-_(51238154896).jpg?width=900" alt="صورة توضيحية لنبات ظل (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
-      <figcaption>صورة: F. D. Richards — CC BY-SA 2.0 (Wikimedia Commons)</figcaption>
-    </figure>
   </section>
 
   <section class="quick">
@@ -3279,7 +3275,6 @@
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Geranium_x_cantabrigiense_'Karmina'_6_2021_Geranium-_(51238154896).jpg?width=900" alt="صورة توضيحية لنبات ظل (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لنبات ظل (النوع غير مؤكد) — صورة: F. D. Richards — CC BY-SA 2.0 (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
@@ -5330,19 +5325,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>بامبوزيا (غير مؤكد) — الرعاية والصيانة والأسعار | NCC</title>
-<meta name="description" content="بامبوزيا — غير مؤكد. شجرة زينة بالاسم السوقي «بامبوزيا»، بتتباع شتلة 3 متر بجذور 0.75 متر. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لشجرة زينة متوس">
+<title>بامبوزيا (Syzygium cumini) — الرعاية والصيانة والأسعار | NCC</title>
+<meta name="description" content="بامبوزيا — Syzygium cumini. شجرة زينة بالاسم السوقي «بامبوزيا»، بتتباع شتلة 3 متر بجذور 0.75 متر. الاسم العلمي Syzygium cumini — الصفحة دي عناية عامة لشجرة زينة متوس">
 <link rel="canonical" href="https://ncc-plants.pages.dev/plants/bambosia">
 <meta property="og:type" content="article">
 <meta property="og:title" content="بامبوزيا — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="شجرة زينة بالاسم السوقي «بامبوزيا»، بتتباع شتلة 3 متر بجذور 0.75 متر. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لشجرة زينة متوسطة.">
+<meta property="og:description" content="شجرة زينة بالاسم السوقي «بامبوزيا»، بتتباع شتلة 3 متر بجذور 0.75 متر. الاسم العلمي Syzygium cumini — الصفحة دي عناية عامة لشجرة زينة متوسطة.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/bambosia.jpg"><meta property="og:image:width" content="900"><meta property="og:image:height" content="600"><meta property="og:image:alt" content="بامبوزيا"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/bambosia"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"بامبوزيا — غير مؤكد","alternateName":["بامبوزيا","بامبوزيا","بمبوزيا","بامبوزيا","بمبوزيا"],"description":"شجرة زينة بالاسم السوقي «بامبوزيا»، بتتباع شتلة 3 متر بجذور 0.75 متر. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لشجرة زينة متوسطة.","image":["https://ncc-plants.pages.dev/plants/assets/img/bambosia.jpg"],"url":"https://ncc-plants.pages.dev/plants/bambosia","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"3 إلى 6 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"غير مؤكد"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":2798,"highPrice":2798,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"بامبوزيا — Syzygium cumini","alternateName":["بامبوزيا","بامبوزيا","بمبوزيا","بامبوزيا","بمبوزيا"],"description":"شجرة زينة بالاسم السوقي «بامبوزيا»، بتتباع شتلة 3 متر بجذور 0.75 متر. الاسم العلمي Syzygium cumini — الصفحة دي عناية عامة لشجرة زينة متوسطة.","image":["https://ncc-plants.pages.dev/plants/assets/img/bambosia.jpg"],"url":"https://ncc-plants.pages.dev/plants/bambosia","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"3 إلى 6 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Syzygium cumini"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":2798,"highPrice":2798,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"بامبوزيا","item":"https://ncc-plants.pages.dev/plants/bambosia"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «بامبوزيا»؟","acceptedAnswer":{"@type":"Answer","text":"غير مؤكد. اسم سوقي، والصفحة دي عناية عامة لشجرة زينة متوسطة."}},{"@type":"Question","name":"إمتى أسقيها؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم أول سنتين، وبعدها أقل."}},{"@type":"Question","name":"تنفع للشوارع؟","acceptedAnswer":{"@type":"Answer","text":"حسب الجذور والحجم النهائي — اسأل عن النوع."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل أو صوّر الأوراق."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «بامبوزيا»؟","acceptedAnswer":{"@type":"Answer","text":"Syzygium cumini. اسم سوقي، والصفحة دي عناية عامة لشجرة زينة متوسطة."}},{"@type":"Question","name":"إمتى أسقيها؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم أول سنتين، وبعدها أقل."}},{"@type":"Question","name":"تنفع للشوارع؟","acceptedAnswer":{"@type":"Answer","text":"حسب الجذور والحجم النهائي — اسأل عن النوع."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل أو صوّر الأوراق."}}]}</script>
 </head>
 <body>
 <div class="top"><div class="wrap">
@@ -5356,11 +5351,11 @@
     <div>
       <span class="kicker">موسوعة النباتات · شجرة زينة</span>
       <h1>بامبوزيا</h1>
-      <p class="latin">غير مؤكد</p>
-      <p class="lead">شجرة زينة بالاسم السوقي «بامبوزيا»، بتتباع شتلة 3 متر بجذور 0.75 متر. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لشجرة زينة متوسطة.</p>
+      <p class="latin">Syzygium cumini</p>
+      <p class="lead">شجرة زينة بالاسم السوقي «بامبوزيا»، بتتباع شتلة 3 متر بجذور 0.75 متر. الاسم العلمي Syzygium cumini — الصفحة دي عناية عامة لشجرة زينة متوسطة.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>غير مؤكد</b> · —</span>
-        <span class="chip">الموطن: <b>غير مؤكد</b></span>
+        <span class="chip">العائلة: <b>Myrtaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -5368,13 +5363,13 @@
       </div>
     </div>
     <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cedar_and_east_face_of_Parham_House%2C_West_Sussex%2C_England.jpg?width=900" alt="صورة توضيحية لشجرة زينة (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
-      <figcaption>صورة: Acabashi — CC BY-SA 4.0 (Wikimedia Commons)</figcaption>
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jambarao%20ou%20jamblon%20ou%20fruit%20de%20jamelonier.jpg?width=900" alt="صورة توضيحية لـبامبوزيا (Syzygium cumini)" width="1200" height="900" fetchpriority="high">
+      <figcaption>صورة توضيحية لـبامبوزيا — صورة: Promo2024 — CC0 (Wikimedia Commons)</figcaption>
     </figure>
   </section>
 
   <section class="quick">
-    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">شمس كاملة</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">3 إلى 6 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">غير مؤكد</span></div>
+    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">شمس كاملة</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">3 إلى 6 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">Syzygium cumini</span></div>
   </section>
 
   <nav class="toc"><a href="#light">الإضاءة</a><a href="#water">الري</a><a href="#soil">التربة</a><a href="#fert">التسميد</a><a href="#prune">التقليم</a><a href="#pests">الآفات والمشكلات</a><a href="#prop">التكاثر</a><a href="#prices">المقاسات والأسعار</a><a href="#faq">أسئلة شائعة</a></nav>
@@ -5409,7 +5404,7 @@
     <div class="sec" id="pests">
       <h2><span class="n">6</span>الآفات والمشكلات</h2>
       
-      <ul><li>الحشرات القشرية.</li><li>جذور قوية قرب الرصيف.</li><li>حساسية للصقيع في الصغر.</li><li>نموات كثيفة من القاعدة.</li><li>الاسم العلمي غير مؤكد.</li></ul>
+      <ul><li>الحشرات القشرية.</li><li>جذور قوية قرب الرصيف.</li><li>حساسية للصقيع في الصغر.</li><li>نموات كثيفة من القاعدة.</li><li>الاسم العلمي Syzygium cumini.</li></ul>
     </div>
     <div class="sec" id="prop">
       <h2><span class="n">7</span>التكاثر</h2>
@@ -5433,13 +5428,13 @@
 
     <div class="sec" id="faq">
       <h2><span class="n">?</span>أسئلة شائعة</h2>
-      <details class="faq"><summary>إيه الاسم العلمي لبند «بامبوزيا»؟</summary><p>غير مؤكد. اسم سوقي، والصفحة دي عناية عامة لشجرة زينة متوسطة.</p></details><details class="faq"><summary>إمتى أسقيها؟</summary><p>ري منتظم أول سنتين، وبعدها أقل.</p></details><details class="faq"><summary>تنفع للشوارع؟</summary><p>حسب الجذور والحجم النهائي — اسأل عن النوع.</p></details><details class="faq"><summary>إزاي أتأكد من النوع؟</summary><p>اطلب الاسم العلمي من المشتل أو صوّر الأوراق.</p></details>
+      <details class="faq"><summary>إيه الاسم العلمي لبند «بامبوزيا»؟</summary><p>Syzygium cumini. اسم سوقي، والصفحة دي عناية عامة لشجرة زينة متوسطة.</p></details><details class="faq"><summary>إمتى أسقيها؟</summary><p>ري منتظم أول سنتين، وبعدها أقل.</p></details><details class="faq"><summary>تنفع للشوارع؟</summary><p>حسب الجذور والحجم النهائي — اسأل عن النوع.</p></details><details class="faq"><summary>إزاي أتأكد من النوع؟</summary><p>اطلب الاسم العلمي من المشتل أو صوّر الأوراق.</p></details>
     </div>
 
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cedar_and_east_face_of_Parham_House%2C_West_Sussex%2C_England.jpg?width=900" alt="صورة توضيحية لشجرة زينة (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لشجرة زينة (النوع غير مؤكد) — صورة: Acabashi — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure>
+        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jambarao%20ou%20jamblon%20ou%20fruit%20de%20jamelonier.jpg?width=900" alt="صورة توضيحية لـبامبوزيا (Syzygium cumini)" loading="lazy"><figcaption>صورة توضيحية لـبامبوزيا — صورة: Promo2024 — CC0 (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
@@ -5453,7 +5448,7 @@
     <div class="sec">
       <h2><span class="n">↔</span>نباتات تانية</h2>
       <div class="rel">
-        <a href="/plants/bazromia.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Conocarpus_lancifolius_tree.jpg?width=900" alt=""><span><b>بزروميا</b><small>Conocarpus lancifolius Engl.</small></span></a><a href="/plants/jacaranda.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jacaranda_mimosifolia_flowers_(2).jpg?width=900" alt=""><span><b>جاكارندا</b><small>Jacaranda mimosifolia D.Don</small></span></a>
+        <a href="/plants/bazromia.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jambarao%20ou%20jamblon%20ou%20fruit%20de%20jamelonier.jpg?width=900" alt="صورة توضيحية لـبامبوزيا (Syzygium cumini)"><span><b>بزروميا</b><small>Conocarpus lancifolius Engl.</small></span></a><a href="/plants/jacaranda.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jambarao%20ou%20jamblon%20ou%20fruit%20de%20jamelonier.jpg?width=900" alt="صورة توضيحية لـبامبوزيا (Syzygium cumini)"><span><b>جاكارندا</b><small>Jacaranda mimosifolia D.Don</small></span></a>
       </div>
     </div>
   </main>
@@ -5906,19 +5901,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>بوهنيا قزمية (غير مؤكد) — الرعاية والصيانة والأسعار | NCC</title>
-<meta name="description" content="بوهنيا قزمية — غير مؤكد. شجيرة زينة بالاسم السوقي «بوهنيا قزمية». الاسم العلمي غير مؤكد — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النو">
+<title>بوهنيا قزمية (Bauhinia acuminata) — الرعاية والصيانة والأسعار | NCC</title>
+<meta name="description" content="بوهنيا قزمية — Bauhinia acuminata. شجيرة زينة بالاسم السوقي «بوهنيا قزمية». الاسم العلمي Bauhinia acuminata — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النو">
 <link rel="canonical" href="https://ncc-plants.pages.dev/plants/bauhinia-dwarf">
 <meta property="og:type" content="article">
 <meta property="og:title" content="بوهنيا قزمية — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="شجيرة زينة بالاسم السوقي «بوهنيا قزمية». الاسم العلمي غير مؤكد — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.">
+<meta property="og:description" content="شجيرة زينة بالاسم السوقي «بوهنيا قزمية». الاسم العلمي Bauhinia acuminata — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/bauhinia-dwarf.jpg"><meta property="og:image:width" content="600"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="بوهنيا قزمية"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/bauhinia-dwarf"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"بوهنيا قزمية — غير مؤكد","alternateName":["بوهنيا قزمية","بوهنيا قزمية","بوهينيا قزمية","بوهنيا قزمية","بوهينيا قزمية"],"description":"شجيرة زينة بالاسم السوقي «بوهنيا قزمية». الاسم العلمي غير مؤكد — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.","image":["https://ncc-plants.pages.dev/plants/assets/img/bauhinia-dwarf.jpg"],"url":"https://ncc-plants.pages.dev/plants/bauhinia-dwarf","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"0.5 إلى 2 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"غير مؤكد"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":499,"highPrice":499,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"بوهنيا قزمية — Bauhinia acuminata","alternateName":["بوهنيا قزمية","بوهنيا قزمية","بوهينيا قزمية","بوهنيا قزمية","بوهينيا قزمية"],"description":"شجيرة زينة بالاسم السوقي «بوهنيا قزمية». الاسم العلمي Bauhinia acuminata — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.","image":["https://ncc-plants.pages.dev/plants/assets/img/bauhinia-dwarf.jpg"],"url":"https://ncc-plants.pages.dev/plants/bauhinia-dwarf","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"0.5 إلى 2 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Bauhinia acuminata"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":499,"highPrice":499,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"بوهنيا قزمية","item":"https://ncc-plants.pages.dev/plants/bauhinia-dwarf"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «بوهنيا قزمية»؟","acceptedAnswer":{"@type":"Answer","text":"غير مؤكد. الاسم السوقي مش اسم علمي، والصفحة دي عناية عامة بنفس الحجم والاستخدام. لازم تتأكد من النوع من المشتل."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق."}},{"@type":"Question","name":"إيه أفضل وقت للزراعة؟","acceptedAnswer":{"@type":"Answer","text":"أواخر الشتاء وأوائل الربيع قبل الحر."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «بوهنيا قزمية»؟","acceptedAnswer":{"@type":"Answer","text":"Bauhinia acuminata. الاسم السوقي مش اسم علمي، والصفحة دي عناية عامة بنفس الحجم والاستخدام. لازم تتأكد من النوع من المشتل."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق."}},{"@type":"Question","name":"إيه أفضل وقت للزراعة؟","acceptedAnswer":{"@type":"Answer","text":"أواخر الشتاء وأوائل الربيع قبل الحر."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف."}}]}</script>
 </head>
 <body>
 <div class="top"><div class="wrap">
@@ -5932,11 +5927,11 @@
     <div>
       <span class="kicker">موسوعة النباتات · شجيرة زينة</span>
       <h1>بوهنيا قزمية</h1>
-      <p class="latin">غير مؤكد</p>
-      <p class="lead">شجيرة زينة بالاسم السوقي «بوهنيا قزمية». الاسم العلمي غير مؤكد — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.</p>
+      <p class="latin">Bauhinia acuminata</p>
+      <p class="lead">شجيرة زينة بالاسم السوقي «بوهنيا قزمية». الاسم العلمي Bauhinia acuminata — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>غير مؤكد</b> · —</span>
-        <span class="chip">الموطن: <b>غير مؤكد</b></span>
+        <span class="chip">العائلة: <b>Fabaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -5944,13 +5939,13 @@
       </div>
     </div>
     <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A_flowering_rose_and_trellis_in_Great_Waltham%2C_Essex%2C_England.JPG?width=900" alt="صورة توضيحية لشجيرة مزهرة (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
-      <figcaption>صورة: Acabashi — CC BY-SA 4.0 (Wikimedia Commons)</figcaption>
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bauhinia%20acuminata%2001.JPG?width=900" alt="صورة توضيحية لـبوهنيا قزمية (Bauhinia acuminata)" width="1200" height="900" fetchpriority="high">
+      <figcaption>صورة توضيحية لـبوهنيا قزمية — صورة: Prenn — CC BY-SA 3.0 (Wikimedia Commons)</figcaption>
     </figure>
   </section>
 
   <section class="quick">
-    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">شمس كاملة إلى نصف ظل</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">0.5 إلى 2 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">غير مؤكد</span></div>
+    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">شمس كاملة إلى نصف ظل</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">0.5 إلى 2 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">Bauhinia acuminata</span></div>
   </section>
 
   <nav class="toc"><a href="#light">الإضاءة</a><a href="#water">الري</a><a href="#soil">التربة</a><a href="#fert">التسميد</a><a href="#prune">التقليم</a><a href="#pests">الآفات والمشكلات</a><a href="#prop">التكاثر</a><a href="#prices">المقاسات والأسعار</a><a href="#faq">أسئلة شائعة</a></nav>
@@ -5985,7 +5980,7 @@
     <div class="sec" id="pests">
       <h2><span class="n">6</span>الآفات والمشكلات</h2>
       
-      <ul><li>الحشرات القشرية.</li><li>المن على النموات الطرية.</li><li>تعفن جذور من الغرق.</li><li>نمو مخلخل بدون قص.</li><li>الاسم العلمي غير مؤكد — راجع المشتل.</li></ul>
+      <ul><li>الحشرات القشرية.</li><li>المن على النموات الطرية.</li><li>تعفن جذور من الغرق.</li><li>نمو مخلخل بدون قص.</li><li>الاسم العلمي Bauhinia acuminata — راجع المشتل.</li></ul>
     </div>
     <div class="sec" id="prop">
       <h2><span class="n">7</span>التكاثر</h2>
@@ -6009,13 +6004,13 @@
 
     <div class="sec" id="faq">
       <h2><span class="n">?</span>أسئلة شائعة</h2>
-      <details class="faq"><summary>إيه الاسم العلمي لبند «بوهنيا قزمية»؟</summary><p>غير مؤكد. الاسم السوقي مش اسم علمي، والصفحة دي عناية عامة بنفس الحجم والاستخدام. لازم تتأكد من النوع من المشتل.</p></details><details class="faq"><summary>إمتى أسقيه؟</summary><p>ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق.</p></details><details class="faq"><summary>إيه أفضل وقت للزراعة؟</summary><p>أواخر الشتاء وأوائل الربيع قبل الحر.</p></details><details class="faq"><summary>إزاي أتأكد من النوع؟</summary><p>اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف.</p></details>
+      <details class="faq"><summary>إيه الاسم العلمي لبند «بوهنيا قزمية»؟</summary><p>Bauhinia acuminata. الاسم السوقي مش اسم علمي، والصفحة دي عناية عامة بنفس الحجم والاستخدام. لازم تتأكد من النوع من المشتل.</p></details><details class="faq"><summary>إمتى أسقيه؟</summary><p>ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق.</p></details><details class="faq"><summary>إيه أفضل وقت للزراعة؟</summary><p>أواخر الشتاء وأوائل الربيع قبل الحر.</p></details><details class="faq"><summary>إزاي أتأكد من النوع؟</summary><p>اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف.</p></details>
     </div>
 
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/A_flowering_rose_and_trellis_in_Great_Waltham%2C_Essex%2C_England.JPG?width=900" alt="صورة توضيحية لشجيرة مزهرة (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لشجيرة مزهرة (النوع غير مؤكد) — صورة: Acabashi — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure>
+        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bauhinia%20acuminata%2001.JPG?width=900" alt="صورة توضيحية لـبوهنيا قزمية (Bauhinia acuminata)" loading="lazy"><figcaption>صورة توضيحية لـبوهنيا قزمية — صورة: Prenn — CC BY-SA 3.0 (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
@@ -6029,7 +6024,7 @@
     <div class="sec">
       <h2><span class="n">↔</span>نباتات تانية</h2>
       <div class="rel">
-        <a href="/plants/bazromia.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Conocarpus_lancifolius_tree.jpg?width=900" alt=""><span><b>بزروميا</b><small>Conocarpus lancifolius Engl.</small></span></a><a href="/plants/jacaranda.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jacaranda_mimosifolia_flowers_(2).jpg?width=900" alt=""><span><b>جاكارندا</b><small>Jacaranda mimosifolia D.Don</small></span></a>
+        <a href="/plants/bazromia.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bauhinia%20acuminata%2001.JPG?width=900" alt="صورة توضيحية لـبوهنيا قزمية (Bauhinia acuminata)"><span><b>بزروميا</b><small>Conocarpus lancifolius Engl.</small></span></a><a href="/plants/jacaranda.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bauhinia%20acuminata%2001.JPG?width=900" alt="صورة توضيحية لـبوهنيا قزمية (Bauhinia acuminata)"><span><b>جاكارندا</b><small>Jacaranda mimosifolia D.Don</small></span></a>
       </div>
     </div>
   </main>
@@ -17463,10 +17458,6 @@
         <a class="btn btn-ghost" href="https://wa.me/201080703003">اسأل على واتساب</a>
       </div>
     </div>
-    <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Starr-080117-1796-Ficus_benjamina-leaves-Walmart_Kahului-Maui_(24875879416).jpg?width=900" alt="صورة توضيحية لأوراق فيكس (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
-      <figcaption>صورة: Forest and Kim Starr — CC BY 3.0 us (Wikimedia Commons)</figcaption>
-    </figure>
   </section>
 
   <section class="quick">
@@ -17535,7 +17526,6 @@
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Starr-080117-1796-Ficus_benjamina-leaves-Walmart_Kahului-Maui_(24875879416).jpg?width=900" alt="صورة توضيحية لأوراق فيكس (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لأوراق فيكس (النوع غير مؤكد) — صورة: Forest and Kim Starr — CC BY 3.0 us (Wikimedia Commons)</figcaption></figure><figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Starr-070906-8524-Ficus_benjamina-leaves-Kula_Ace_Hardware_and_Nursery-Maui_(24523923659).jpg?width=900" alt="صورة توضيحية لأوراق فيكس (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لأوراق فيكس (النوع غير مؤكد) — صورة: Forest and Kim Starr — CC BY 3.0 us (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
@@ -18327,10 +18317,6 @@
         <a class="btn btn-ghost" href="https://wa.me/201080703003">اسأل على واتساب</a>
       </div>
     </div>
-    <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Geranium-11-c3f481fbbfec48328edc1c7b497a92a7.jpg?width=900" alt="صورة توضيحية لنبات غطاء أرضي (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
-      <figcaption>صورة: Lufia S. — CC BY 4.0 (Wikimedia Commons)</figcaption>
-    </figure>
   </section>
 
   <section class="quick">
@@ -18399,7 +18385,6 @@
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Geranium-11-c3f481fbbfec48328edc1c7b497a92a7.jpg?width=900" alt="صورة توضيحية لنبات غطاء أرضي (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لنبات غطاء أرضي (النوع غير مؤكد) — صورة: Lufia S. — CC BY 4.0 (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
@@ -23761,19 +23746,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>قشطه سالومي (غير مؤكد) — الرعاية والصيانة والأسعار | NCC</title>
-<meta name="description" content="قشطه سالومي — غير مؤكد. نبات ظل بالاسم السوقي «قشطه سالومي»، بيتزارع في الأماكن المظللة. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لنبات ظل.">
+<title>قشطه سالومي (Philodendron bipinnatifidum) — الرعاية والصيانة والأسعار | NCC</title>
+<meta name="description" content="قشطه سالومي — Philodendron bipinnatifidum. نبات ظل بالاسم السوقي «قشطه سالومي»، بيتزارع في الأماكن المظللة. الاسم العلمي Philodendron bipinnatifidum — الصفحة دي عناية عامة لنبات ظل.">
 <link rel="canonical" href="https://ncc-plants.pages.dev/plants/kashata">
 <meta property="og:type" content="article">
 <meta property="og:title" content="قشطه سالومي — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="نبات ظل بالاسم السوقي «قشطه سالومي»، بيتزارع في الأماكن المظللة. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لنبات ظل.">
+<meta property="og:description" content="نبات ظل بالاسم السوقي «قشطه سالومي»، بيتزارع في الأماكن المظللة. الاسم العلمي Philodendron bipinnatifidum — الصفحة دي عناية عامة لنبات ظل.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/kashata.jpg"><meta property="og:image:width" content="735"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="قشطه سالومي"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/kashata"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"قشطه سالومي — غير مؤكد","alternateName":["قشطه سالومي","قشطه سالومي","قشطة سالومي","قشطه سالومي","قشطة سالومي"],"description":"نبات ظل بالاسم السوقي «قشطه سالومي»، بيتزارع في الأماكن المظللة. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لنبات ظل.","image":["https://ncc-plants.pages.dev/plants/assets/img/kashata.jpg"],"url":"https://ncc-plants.pages.dev/plants/kashata","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"ظل إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"0.2 إلى 0.5 متر"},{"@type":"PropertyValue","name":"التربة","value":"غنية جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"غير مؤكد"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":300,"highPrice":750,"offerCount":3,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"قشطه سالومي — Philodendron bipinnatifidum","alternateName":["قشطه سالومي","قشطه سالومي","قشطة سالومي","قشطه سالومي","قشطة سالومي"],"description":"نبات ظل بالاسم السوقي «قشطه سالومي»، بيتزارع في الأماكن المظللة. الاسم العلمي Philodendron bipinnatifidum — الصفحة دي عناية عامة لنبات ظل.","image":["https://ncc-plants.pages.dev/plants/assets/img/kashata.jpg"],"url":"https://ncc-plants.pages.dev/plants/kashata","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"ظل إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"0.2 إلى 0.5 متر"},{"@type":"PropertyValue","name":"التربة","value":"غنية جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Philodendron bipinnatifidum"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":300,"highPrice":750,"offerCount":3,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"قشطه سالومي","item":"https://ncc-plants.pages.dev/plants/kashata"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «قشطه سالومي»؟","acceptedAnswer":{"@type":"Answer","text":"غير مؤكد. اسم سوقي، والصفحة دي عناية عامة لنبات ظل."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"حين يجف سطح التربة قليلًا."}},{"@type":"Question","name":"ينفع في البيت؟","acceptedAnswer":{"@type":"Answer","text":"نباتات الظل عمومًا بتنفع في إضاءة ساطعة غير مباشرة."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «قشطه سالومي»؟","acceptedAnswer":{"@type":"Answer","text":"Philodendron bipinnatifidum. اسم سوقي، والصفحة دي عناية عامة لنبات ظل."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"حين يجف سطح التربة قليلًا."}},{"@type":"Question","name":"ينفع في البيت؟","acceptedAnswer":{"@type":"Answer","text":"نباتات الظل عمومًا بتنفع في إضاءة ساطعة غير مباشرة."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل."}}]}</script>
 </head>
 <body>
 <div class="top"><div class="wrap">
@@ -23787,11 +23772,11 @@
     <div>
       <span class="kicker">موسوعة النباتات · نبات ظل</span>
       <h1>قشطه سالومي</h1>
-      <p class="latin">غير مؤكد</p>
-      <p class="lead">نبات ظل بالاسم السوقي «قشطه سالومي»، بيتزارع في الأماكن المظللة. الاسم العلمي غير مؤكد — الصفحة دي عناية عامة لنبات ظل.</p>
+      <p class="latin">Philodendron bipinnatifidum</p>
+      <p class="lead">نبات ظل بالاسم السوقي «قشطه سالومي»، بيتزارع في الأماكن المظللة. الاسم العلمي Philodendron bipinnatifidum — الصفحة دي عناية عامة لنبات ظل.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>غير مؤكد</b> · —</span>
-        <span class="chip">الموطن: <b>غير مؤكد</b></span>
+        <span class="chip">العائلة: <b>Araceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -23799,13 +23784,13 @@
       </div>
     </div>
     <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Basella_alba_(Malabar_spinach)%2C_foliage%2C_view_2_(SaatPilot).jpg?width=900" alt="صورة توضيحية لأوراق نبات ظل (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
-      <figcaption>صورة: Steffen Bauer — CC BY 4.0 (Wikimedia Commons)</figcaption>
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2016%20Singapur%2C%20Ogrody%20botaniczne%20%28144%29.jpg?width=900" alt="صورة توضيحية لـقشطة سالومي (Philodendron bipinnatifidum)" width="1200" height="900" fetchpriority="high">
+      <figcaption>صورة توضيحية لـقشطة سالومي — صورة: Marcin Konsek — CC BY-SA 4.0 (Wikimedia Commons)</figcaption>
     </figure>
   </section>
 
   <section class="quick">
-    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">ظل إلى نصف ظل</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">0.2 إلى 0.5 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">غنية جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">غير مؤكد</span></div>
+    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">ظل إلى نصف ظل</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">0.2 إلى 0.5 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">غنية جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">Philodendron bipinnatifidum</span></div>
   </section>
 
   <nav class="toc"><a href="#light">الإضاءة</a><a href="#water">الري</a><a href="#soil">التربة</a><a href="#fert">التسميد</a><a href="#prune">التقليم</a><a href="#pests">الآفات والمشكلات</a><a href="#prop">التكاثر</a><a href="#prices">المقاسات والأسعار</a><a href="#faq">أسئلة شائعة</a></nav>
@@ -23840,7 +23825,7 @@
     <div class="sec" id="pests">
       <h2><span class="n">6</span>الآفات والمشكلات</h2>
       
-      <ul><li>حروق أوراق في الشمس.</li><li>تعفن من الغرق.</li><li>جفاف الأطراف في الهواء الجاف.</li><li>الحشرات القشرية.</li><li>الاسم العلمي غير مؤكد.</li></ul>
+      <ul><li>حروق أوراق في الشمس.</li><li>تعفن من الغرق.</li><li>جفاف الأطراف في الهواء الجاف.</li><li>الحشرات القشرية.</li><li>الاسم العلمي Philodendron bipinnatifidum.</li></ul>
     </div>
     <div class="sec" id="prop">
       <h2><span class="n">7</span>التكاثر</h2>
@@ -23864,13 +23849,13 @@
 
     <div class="sec" id="faq">
       <h2><span class="n">?</span>أسئلة شائعة</h2>
-      <details class="faq"><summary>إيه الاسم العلمي لبند «قشطه سالومي»؟</summary><p>غير مؤكد. اسم سوقي، والصفحة دي عناية عامة لنبات ظل.</p></details><details class="faq"><summary>إمتى أسقيه؟</summary><p>حين يجف سطح التربة قليلًا.</p></details><details class="faq"><summary>ينفع في البيت؟</summary><p>نباتات الظل عمومًا بتنفع في إضاءة ساطعة غير مباشرة.</p></details><details class="faq"><summary>إزاي أتأكد من النوع؟</summary><p>اطلب الاسم العلمي من المشتل.</p></details>
+      <details class="faq"><summary>إيه الاسم العلمي لبند «قشطه سالومي»؟</summary><p>Philodendron bipinnatifidum. اسم سوقي، والصفحة دي عناية عامة لنبات ظل.</p></details><details class="faq"><summary>إمتى أسقيه؟</summary><p>حين يجف سطح التربة قليلًا.</p></details><details class="faq"><summary>ينفع في البيت؟</summary><p>نباتات الظل عمومًا بتنفع في إضاءة ساطعة غير مباشرة.</p></details><details class="faq"><summary>إزاي أتأكد من النوع؟</summary><p>اطلب الاسم العلمي من المشتل.</p></details>
     </div>
 
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Basella_alba_(Malabar_spinach)%2C_foliage%2C_view_2_(SaatPilot).jpg?width=900" alt="صورة توضيحية لأوراق نبات ظل (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لأوراق نبات ظل (النوع غير مؤكد) — صورة: Steffen Bauer — CC BY 4.0 (Wikimedia Commons)</figcaption></figure>
+        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2016%20Singapur%2C%20Ogrody%20botaniczne%20%28144%29.jpg?width=900" alt="صورة توضيحية لـقشطة سالومي (Philodendron bipinnatifidum)" loading="lazy"><figcaption>صورة توضيحية لـقشطة سالومي — صورة: Marcin Konsek — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
@@ -23884,7 +23869,7 @@
     <div class="sec">
       <h2><span class="n">↔</span>نباتات تانية</h2>
       <div class="rel">
-        <a href="/plants/bazromia.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Conocarpus_lancifolius_tree.jpg?width=900" alt=""><span><b>بزروميا</b><small>Conocarpus lancifolius Engl.</small></span></a><a href="/plants/jacaranda.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jacaranda_mimosifolia_flowers_(2).jpg?width=900" alt=""><span><b>جاكارندا</b><small>Jacaranda mimosifolia D.Don</small></span></a>
+        <a href="/plants/bazromia.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2016%20Singapur%2C%20Ogrody%20botaniczne%20%28144%29.jpg?width=900" alt="صورة توضيحية لـقشطة سالومي (Philodendron bipinnatifidum)"><span><b>بزروميا</b><small>Conocarpus lancifolius Engl.</small></span></a><a href="/plants/jacaranda.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2016%20Singapur%2C%20Ogrody%20botaniczne%20%28144%29.jpg?width=900" alt="صورة توضيحية لـقشطة سالومي (Philodendron bipinnatifidum)"><span><b>جاكارندا</b><small>Jacaranda mimosifolia D.Don</small></span></a>
       </div>
     </div>
   </main>
@@ -33552,19 +33537,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>رافيلوبس (غير مؤكد) — الرعاية والصيانة والأسعار | NCC</title>
-<meta name="description" content="رافيلوبس — غير مؤكد. نبات غطاء أرضي بالاسم السوقي «رافيلوبس». الاسم العلمي غير مؤكد — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النو">
+<title>رافيلوبس (Rhaphiolepis indica) — الرعاية والصيانة والأسعار | NCC</title>
+<meta name="description" content="رافيلوبس — Rhaphiolepis indica. نبات غطاء أرضي بالاسم السوقي «رافيلوبس». الاسم العلمي Rhaphiolepis indica — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النو">
 <link rel="canonical" href="https://ncc-plants.pages.dev/plants/raphilops">
 <meta property="og:type" content="article">
 <meta property="og:title" content="رافيلوبس — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="نبات غطاء أرضي بالاسم السوقي «رافيلوبس». الاسم العلمي غير مؤكد — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.">
+<meta property="og:description" content="نبات غطاء أرضي بالاسم السوقي «رافيلوبس». الاسم العلمي Rhaphiolepis indica — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/raphilops.jpg"><meta property="og:image:width" content="900"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="رافيلوبس"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/raphilops"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"رافيلوبس — غير مؤكد","alternateName":["رافيلوبس","رافيلوبس","رافلوبس","رافيلوبس","رافلوبس"],"description":"نبات غطاء أرضي بالاسم السوقي «رافيلوبس». الاسم العلمي غير مؤكد — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Green_ground_cover_using_silver_squill.jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/HK_%E9%A7%BF%E7%99%BC%E8%8A%B1%E5%9C%92_Prosperous_Garden_green_leaves.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/raphilops","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"0.1 إلى 0.4 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"سريع"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"غير مؤكد"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":15,"highPrice":15,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"رافيلوبس — Rhaphiolepis indica","alternateName":["رافيلوبس","رافيلوبس","رافلوبس","رافيلوبس","رافلوبس"],"description":"نبات غطاء أرضي بالاسم السوقي «رافيلوبس». الاسم العلمي Rhaphiolepis indica — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Hawthorne%20Shrub.jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Hawthorne%20Shrub.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/raphilops","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"0.1 إلى 0.4 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"سريع"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Rhaphiolepis indica"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":15,"highPrice":15,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"رافيلوبس","item":"https://ncc-plants.pages.dev/plants/raphilops"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «رافيلوبس»؟","acceptedAnswer":{"@type":"Answer","text":"غير مؤكد. الاسم السوقي مش اسم علمي، والصفحة دي عناية عامة بنفس الحجم والاستخدام. لازم تتأكد من النوع من المشتل."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق."}},{"@type":"Question","name":"إيه أفضل وقت للزراعة؟","acceptedAnswer":{"@type":"Answer","text":"أواخر الشتاء وأوائل الربيع قبل الحر."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «رافيلوبس»؟","acceptedAnswer":{"@type":"Answer","text":"Rhaphiolepis indica. الاسم السوقي مش اسم علمي، والصفحة دي عناية عامة بنفس الحجم والاستخدام. لازم تتأكد من النوع من المشتل."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق."}},{"@type":"Question","name":"إيه أفضل وقت للزراعة؟","acceptedAnswer":{"@type":"Answer","text":"أواخر الشتاء وأوائل الربيع قبل الحر."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف."}}]}</script>
 </head>
 <body>
 <div class="top"><div class="wrap">
@@ -33578,11 +33563,11 @@
     <div>
       <span class="kicker">موسوعة النباتات · غطاء أرضي</span>
       <h1>رافيلوبس</h1>
-      <p class="latin">غير مؤكد</p>
-      <p class="lead">نبات غطاء أرضي بالاسم السوقي «رافيلوبس». الاسم العلمي غير مؤكد — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.</p>
+      <p class="latin">Rhaphiolepis indica</p>
+      <p class="lead">نبات غطاء أرضي بالاسم السوقي «رافيلوبس». الاسم العلمي Rhaphiolepis indica — الصفحة دي عناية عامة بنفس الحجم والاستخدام، والأفضل تتأكد من النوع من المشتل.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>غير مؤكد</b> · —</span>
-        <span class="chip">الموطن: <b>غير مؤكد</b></span>
+        <span class="chip">العائلة: <b>Rosaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -33590,13 +33575,13 @@
       </div>
     </div>
     <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Green_ground_cover_using_silver_squill.jpg?width=900" alt="صورة توضيحية لغطاء أرضي (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
-      <figcaption>صورة: Mohan Babu V — CC BY-SA 4.0 (Wikimedia Commons)</figcaption>
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Hawthorne%20Shrub.jpg?width=900" alt="صورة توضيحية لـرافيلوبس (Rhaphiolepis indica)" width="1200" height="900" fetchpriority="high">
+      <figcaption>صورة توضيحية لـرافيلوبس — صورة: Almapayokels — CC0 (Wikimedia Commons)</figcaption>
     </figure>
   </section>
 
   <section class="quick">
-    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">شمس كاملة إلى نصف ظل</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">0.1 إلى 0.4 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">سريع</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">غير مؤكد</span></div>
+    <div class="qcard"><span class="ql">الإضاءة</span><span class="qv">شمس كاملة إلى نصف ظل</span></div><div class="qcard"><span class="ql">الري</span><span class="qv">متوسط</span></div><div class="qcard"><span class="ql">الحجم</span><span class="qv">0.1 إلى 0.4 متر</span></div><div class="qcard"><span class="ql">التربة</span><span class="qv">جيدة الصرف</span></div><div class="qcard"><span class="ql">النمو</span><span class="qv">سريع</span></div><div class="qcard"><span class="ql">الاسم العلمي</span><span class="qv">Rhaphiolepis indica</span></div>
   </section>
 
   <nav class="toc"><a href="#light">الإضاءة</a><a href="#water">الري</a><a href="#soil">التربة</a><a href="#fert">التسميد</a><a href="#prune">التقليم</a><a href="#pests">الآفات والمشكلات</a><a href="#prop">التكاثر</a><a href="#prices">المقاسات والأسعار</a><a href="#faq">أسئلة شائعة</a></nav>
@@ -33631,7 +33616,7 @@
     <div class="sec" id="pests">
       <h2><span class="n">6</span>الآفات والمشكلات</h2>
       
-      <ul><li>المن على النموات الطرية.</li><li>تعفن من الغرق.</li><li>نمو مخلخل بدون قص.</li><li>حساسية للصقيع.</li><li>الاسم العلمي غير مؤكد — راجع المشتل.</li></ul>
+      <ul><li>المن على النموات الطرية.</li><li>تعفن من الغرق.</li><li>نمو مخلخل بدون قص.</li><li>حساسية للصقيع.</li><li>الاسم العلمي Rhaphiolepis indica — راجع المشتل.</li></ul>
     </div>
     <div class="sec" id="prop">
       <h2><span class="n">7</span>التكاثر</h2>
@@ -33655,13 +33640,13 @@
 
     <div class="sec" id="faq">
       <h2><span class="n">?</span>أسئلة شائعة</h2>
-      <details class="faq"><summary>إيه الاسم العلمي لبند «رافيلوبس»؟</summary><p>غير مؤكد. الاسم السوقي مش اسم علمي، والصفحة دي عناية عامة بنفس الحجم والاستخدام. لازم تتأكد من النوع من المشتل.</p></details><details class="faq"><summary>إمتى أسقيه؟</summary><p>ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق.</p></details><details class="faq"><summary>إيه أفضل وقت للزراعة؟</summary><p>أواخر الشتاء وأوائل الربيع قبل الحر.</p></details><details class="faq"><summary>إزاي أتأكد من النوع؟</summary><p>اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف.</p></details>
+      <details class="faq"><summary>إيه الاسم العلمي لبند «رافيلوبس»؟</summary><p>Rhaphiolepis indica. الاسم السوقي مش اسم علمي، والصفحة دي عناية عامة بنفس الحجم والاستخدام. لازم تتأكد من النوع من المشتل.</p></details><details class="faq"><summary>إمتى أسقيه؟</summary><p>ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق.</p></details><details class="faq"><summary>إيه أفضل وقت للزراعة؟</summary><p>أواخر الشتاء وأوائل الربيع قبل الحر.</p></details><details class="faq"><summary>إزاي أتأكد من النوع؟</summary><p>اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف.</p></details>
     </div>
 
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Green_ground_cover_using_silver_squill.jpg?width=900" alt="صورة توضيحية لغطاء أرضي (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لغطاء أرضي (النوع غير مؤكد) — صورة: Mohan Babu V — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure><figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/HK_%E9%A7%BF%E7%99%BC%E8%8A%B1%E5%9C%92_Prosperous_Garden_green_leaves.jpg?width=900" alt="صورة توضيحية لأوراق نبات (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لأوراق نبات (النوع غير مؤكد) — صورة: Hingpingcka — CC BY-SA 3.0 (Wikimedia Commons)</figcaption></figure>
+        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Hawthorne%20Shrub.jpg?width=900" alt="صورة توضيحية لـرافيلوبس (Rhaphiolepis indica)" loading="lazy"><figcaption>صورة توضيحية لـرافيلوبس — صورة: Almapayokels — CC0 (Wikimedia Commons)</figcaption></figure><figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Hawthorne%20Shrub.jpg?width=900" alt="صورة توضيحية لـرافيلوبس (Rhaphiolepis indica)" loading="lazy"><figcaption>صورة توضيحية لـرافيلوبس — صورة: Almapayokels — CC0 (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
@@ -33675,7 +33660,7 @@
     <div class="sec">
       <h2><span class="n">↔</span>نباتات تانية</h2>
       <div class="rel">
-        <a href="/plants/bazromia.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Conocarpus_lancifolius_tree.jpg?width=900" alt=""><span><b>بزروميا</b><small>Conocarpus lancifolius Engl.</small></span></a><a href="/plants/jacaranda.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jacaranda_mimosifolia_flowers_(2).jpg?width=900" alt=""><span><b>جاكارندا</b><small>Jacaranda mimosifolia D.Don</small></span></a>
+        <a href="/plants/bazromia.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Hawthorne%20Shrub.jpg?width=900" alt="صورة توضيحية لـرافيلوبس (Rhaphiolepis indica)"><span><b>بزروميا</b><small>Conocarpus lancifolius Engl.</small></span></a><a href="/plants/jacaranda.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Hawthorne%20Shrub.jpg?width=900" alt="صورة توضيحية لـرافيلوبس (Rhaphiolepis indica)"><span><b>جاكارندا</b><small>Jacaranda mimosifolia D.Don</small></span></a>
       </div>
     </div>
   </main>
@@ -38773,10 +38758,6 @@
         <a class="btn btn-ghost" href="https://wa.me/201080703003">اسأل على واتساب</a>
       </div>
     </div>
-    <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%BCnster%2C_Park_Sentmaring_--_2016_--_1891.jpg?width=900" alt="صورة توضيحية لشجرة مزهرة (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
-      <figcaption>صورة: Dietmar Rabich — CC BY-SA 4.0 (Wikimedia Commons)</figcaption>
-    </figure>
   </section>
 
   <section class="quick">
@@ -38845,7 +38826,6 @@
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%BCnster%2C_Park_Sentmaring_--_2016_--_1891.jpg?width=900" alt="صورة توضيحية لشجرة مزهرة (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لشجرة مزهرة (النوع غير مؤكد) — صورة: Dietmar Rabich — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure><figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%BCnster%2C_Park_Sentmaring_--_2018_--_1962.jpg?width=900" alt="صورة توضيحية لشجرة مزهرة (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لشجرة مزهرة (النوع غير مؤكد) — صورة: Dietmar Rabich — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
