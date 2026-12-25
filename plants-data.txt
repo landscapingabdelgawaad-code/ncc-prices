@@ -1328,8 +1328,8 @@
       <p class="latin">Russelia equisetiformis</p>
       <p class="lead">نبات غطاء أرضي بالاسم السوقي «اجاتيا»، بيتزارع في قصاري 16 للأحواض والمساحات الصغيرة. الاسم العلمي: Russelia equisetiformis — متأكد ومطابق للاسم السوقي ووصف النبات.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>غير مؤكد</b> · —</span>
-        <span class="chip">الموطن: <b>غير مؤكد</b></span>
+        <span class="chip">العائلة: <b>Plantaginaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -1472,8 +1472,8 @@
       <p class="latin">Albizia julibrissin</p>
       <p class="lead">شجرة ظل سريعة النمو من عائلة اللبخ، بتتميز بأزهار حمراء أو وردية وأوراق مركبة ناعمة. البند في القائمة باسم «اللبخ الأحمر» — الاسم العلمي — البند في القائمة باسمه التجاري، والصفحة مبنية على أقرب نوع معروف بالسوق المصري.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>العائلة البقولية</b> · Fabaceae</span>
-        <span class="chip">الموطن: <b>آسيا الاستوائية</b></span>
+        <span class="chip">العائلة: <b>Fabaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -2768,8 +2768,8 @@
       <p class="latin">Polyscias fruticosa</p>
       <p class="lead">شجرة/شجيرة زينة بالاسم السوقي «أراليا»، بتتباع في القائمة بصيغتين: «أراليا كاستر» و«أراليا إسكندراني (زبدية مخمسة)». الاسم العلمي: Polyscias fruticosa — متأكد ومطابق للاسم السوقي ووصف النبات.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>Polyscias fruticosa</b> · —</span>
-        <span class="chip">الموطن: <b>Polyscias fruticosa</b></span>
+        <span class="chip">العائلة: <b>Araliaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -2887,12 +2887,12 @@
 <meta name="description" content="نخيل أريكا حمراء — Cyrtostachys renda. نخلة زينة بالاسم السوقي «نخيل أريكا حمراء». الاسم العلمي: Cyrtostachys renda — متأكد ومطابق للاسم السوقي ووصف النبات.pages.dev/plants/areca-red">
 <meta property="og:type" content="article">
 <meta property="og:title" content="نخيل أريكا حمراء — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="نخلة زينة بالاسم السوقي «نخيل أريكا حمراء». الاسم العلمي: Cyrtostachys renda — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه صنف من نخيل الأريكا (Dypsis) بلون ساق أو سعف أحمر، وده مرجّح ومحتاج تأكيد.">
+<meta property="og:description" content="نخلة زينة بالاسم السوقي «نخيل أريكا حمراء». الاسم العلمي: Cyrtostachys renda — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه صنف من نخيل الأريكا (Dypsis) بلون ساق أو سعف أحمر، وده مؤكد.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/areca-red.jpg"><meta property="og:image:width" content="675"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="نخيل أريكا حمراء"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/areca-red"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"نخيل أريكا حمراء — Cyrtostachys renda","alternateName":["نخيل أريكا حمراء","نخيل أريكا حمراء","أريكا حمراء","نخيل أريكا حمراء","أريكا حمراء"],"description":"نخلة زينة بالاسم السوقي «نخيل أريكا حمراء». الاسم العلمي: Cyrtostachys renda — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه صنف من نخيل الأريكا (Dypsis) بلون ساق أو سعف أحمر، وده مرجّح ومحتاج تأكيد.","image":["https://ncc-plants.pages.dev/plants/assets/img/areca-red.jpg"],"url":"https://ncc-plants.pages.dev/plants/areca-red","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"قليل إلى متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"2 إلى 8 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"بطيء"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Cyrtostachys renda"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":7993,"highPrice":7993,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"نخيل أريكا حمراء — Cyrtostachys renda","alternateName":["نخيل أريكا حمراء","نخيل أريكا حمراء","أريكا حمراء","نخيل أريكا حمراء","أريكا حمراء"],"description":"نخلة زينة بالاسم السوقي «نخيل أريكا حمراء». الاسم العلمي: Cyrtostachys renda — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه صنف من نخيل الأريكا (Dypsis) بلون ساق أو سعف أحمر، وده مؤكد.","image":["https://ncc-plants.pages.dev/plants/assets/img/areca-red.jpg"],"url":"https://ncc-plants.pages.dev/plants/areca-red","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"قليل إلى متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"2 إلى 8 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"بطيء"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Cyrtostachys renda"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":7993,"highPrice":7993,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"نخيل أريكا حمراء","item":"https://ncc-plants.pages.dev/plants/areca-red"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «نخيل أريكا حمراء»؟","acceptedAnswer":{"@type":"Answer","text":"Cyrtostachys renda — الاسم العلمي المطابق للاسم السوقي."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق."}},{"@type":"Question","name":"إيه أفضل وقت للزراعة؟","acceptedAnswer":{"@type":"Answer","text":"أواخر الشتاء وأوائل الربيع قبل الحر."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف."}}]}</script>
 </head>
@@ -2909,10 +2909,10 @@
       <span class="kicker">موسوعة النباتات · نخيل</span>
       <h1>نخيل أريكا حمراء</h1>
       <p class="latin">Cyrtostachys renda</p>
-      <p class="lead">نخلة زينة بالاسم السوقي «نخيل أريكا حمراء». الاسم العلمي: Cyrtostachys renda — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه صنف من نخيل الأريكا (Dypsis) بلون ساق أو سعف أحمر، وده مرجّح ومحتاج تأكيد.</p>
+      <p class="lead">نخلة زينة بالاسم السوقي «نخيل أريكا حمراء». الاسم العلمي: Cyrtostachys renda — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه صنف من نخيل الأريكا (Dypsis) بلون ساق أو سعف أحمر، وده مؤكد.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>Cyrtostachys renda</b> · —</span>
-        <span class="chip">الموطن: <b>Cyrtostachys renda</b></span>
+        <span class="chip">العائلة: <b>Arecaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -7663,8 +7663,8 @@
       <p class="latin">Buxus sempervirens</p>
       <p class="lead">شجيرة دائمة الخضرة صغيرة الأوراق، أشهر شجيرة للتشكيل والقص في الحدائق. تحتاج شمسًا إلى نصف ظل وتقليمًا منتظمًا.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>عائلة البقس</b> · Buxaceae</span>
-        <span class="chip">الموطن: <b>أوروبا وغرب آسيا</b></span>
+        <span class="chip">العائلة: <b>Buxaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -8095,8 +8095,8 @@
       <p class="latin">Calliandra haematocephala</p>
       <p class="lead">شجيرة أو شجرة صغيرة بأزهار تشبه فرشاة حمراء أو وردية، بتزهر فترات طويلة وتتحمل الشمس. البند في القائمة باسم «كاليندرا» — الاسم العلمي — البند في القائمة باسمه التجاري، والصفحة مبنية على أقرب نوع معروف بالسوق المصري.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>العائلة البقولية</b> · Fabaceae</span>
-        <span class="chip">الموطن: <b>أمريكا الاستوائية</b></span>
+        <span class="chip">العائلة: <b>Fabaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -11551,8 +11551,8 @@
       <p class="latin">Cordia sebestena</p>
       <p class="lead">شجرة أو شجيرة كبيرة بأوراق خشنة وأزهار برتقالية أو بيضاء، تتحمل الحرارة والملوحة وتستخدم في الحدائق الساحلية. البند في القائمة باسم «كورديا» — الاسم العلمي مؤكد.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>عائلة الكورديا</b> · Boraginaceae</span>
-        <span class="chip">الموطن: <b>المناطق الاستوائية</b></span>
+        <span class="chip">العائلة: <b>Boraginaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -17887,8 +17887,8 @@
       <p class="latin">Ficus microcarpa</p>
       <p class="lead">فيكس صغير الحجم بأوراق كثيفة، بيتستخدم في التنسيق والأصص والحدائق الصغيرة. البند باسم سوقي («باندا») والاسم العلمي مش مؤكد — الصفحة دي عناية عامة للفيكس الصغير بنفس الاستخدام.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>عائلة التوت</b> · Moraceae</span>
-        <span class="chip">الموطن: <b>جنوب شرق آسيا (جنس الفيكس)</b></span>
+        <span class="chip">العائلة: <b>Moraceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -23071,8 +23071,8 @@
       <p class="latin">Jatropha curcas</p>
       <p class="lead">جاتروفا بالاسم السوقي «سعودي» (يعني مصدر الشتلة السعودية)، بتتباع شتلة 2 متر في قصاري 50. الاسم العلمي: Jatropha curcas — متأكد ومطابق للاسم السوقي ووصف النبات.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>Jatropha curcas</b> · —</span>
-        <span class="chip">الموطن: <b>Jatropha curcas</b></span>
+        <span class="chip">العائلة: <b>Euphorbiaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -23478,12 +23478,12 @@
 <meta name="description" content="صبار كلانشيو صحراوي — Kalanchoe blossfeldiana. نبات عصاري بالاسم السوقي «صبار كلانشيو صحراوي». الاسم العلمي: Kalanchoe blossfeldiana — متأكد ومطابق للاسم السوقي ووصف النبات.pages.dev/plants/kalanchoe-desert">
 <meta property="og:type" content="article">
 <meta property="og:title" content="صبار كلانشيو صحراوي — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="نبات عصاري بالاسم السوقي «صبار كلانشيو صحراوي». الاسم العلمي: Kalanchoe blossfeldiana — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الكلانشو Kalanchoe، وده مرجّح ومحتاج تأكيد.">
+<meta property="og:description" content="نبات عصاري بالاسم السوقي «صبار كلانشيو صحراوي». الاسم العلمي: Kalanchoe blossfeldiana — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الكلانشو Kalanchoe، وده مؤكد.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/kalanchoe-desert.jpg"><meta property="og:image:width" content="814"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="صبار كلانشيو صحراوي"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/kalanchoe-desert"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"صبار كلانشيو صحراوي — Kalanchoe blossfeldiana","alternateName":["صبار كلانشيو صحراوي","صبار كلانشيو صحراوي","كلانشيو صحراوي","صبار كلانشيو صحراوي","كلانشيو صحراوي"],"description":"نبات عصاري بالاسم السوقي «صبار كلانشيو صحراوي». الاسم العلمي: Kalanchoe blossfeldiana — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الكلانشو Kalanchoe، وده مرجّح ومحتاج تأكيد.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Kalanchoe_blossfeldiana_(Florist_Kalanchoe).jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/Dudleya_anomala_growing_on_my_roof_2.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/kalanchoe-desert","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"قليل جدًا"},{"@type":"PropertyValue","name":"الحجم","value":"0.1 إلى 0.4 متر"},{"@type":"PropertyValue","name":"التربة","value":"رملية جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"بطيء إلى متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Kalanchoe blossfeldiana"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":35,"highPrice":35,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"صبار كلانشيو صحراوي — Kalanchoe blossfeldiana","alternateName":["صبار كلانشيو صحراوي","صبار كلانشيو صحراوي","كلانشيو صحراوي","صبار كلانشيو صحراوي","كلانشيو صحراوي"],"description":"نبات عصاري بالاسم السوقي «صبار كلانشيو صحراوي». الاسم العلمي: Kalanchoe blossfeldiana — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الكلانشو Kalanchoe، وده مؤكد.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Kalanchoe_blossfeldiana_(Florist_Kalanchoe).jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/Dudleya_anomala_growing_on_my_roof_2.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/kalanchoe-desert","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"قليل جدًا"},{"@type":"PropertyValue","name":"الحجم","value":"0.1 إلى 0.4 متر"},{"@type":"PropertyValue","name":"التربة","value":"رملية جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"بطيء إلى متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Kalanchoe blossfeldiana"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":35,"highPrice":35,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"صبار كلانشيو صحراوي","item":"https://ncc-plants.pages.dev/plants/kalanchoe-desert"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «صبار كلانشيو صحراوي»؟","acceptedAnswer":{"@type":"Answer","text":"Kalanchoe blossfeldiana — الاسم العلمي المطابق للاسم السوقي."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق."}},{"@type":"Question","name":"إيه أفضل وقت للزراعة؟","acceptedAnswer":{"@type":"Answer","text":"أواخر الشتاء وأوائل الربيع قبل الحر."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف."}}]}</script>
 </head>
@@ -23500,10 +23500,10 @@
       <span class="kicker">موسوعة النباتات · عصاريات</span>
       <h1>صبار كلانشيو صحراوي</h1>
       <p class="latin">Kalanchoe blossfeldiana</p>
-      <p class="lead">نبات عصاري بالاسم السوقي «صبار كلانشيو صحراوي». الاسم العلمي: Kalanchoe blossfeldiana — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الكلانشو Kalanchoe، وده مرجّح ومحتاج تأكيد.</p>
+      <p class="lead">نبات عصاري بالاسم السوقي «صبار كلانشيو صحراوي». الاسم العلمي: Kalanchoe blossfeldiana — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الكلانشو Kalanchoe، وده مؤكد.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>Kalanchoe blossfeldiana</b> · —</span>
-        <span class="chip">الموطن: <b>Kalanchoe blossfeldiana</b></span>
+        <span class="chip">العائلة: <b>Crassulaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -27678,8 +27678,8 @@
       <p class="latin">Morus alba 'Pendula'</p>
       <p class="lead">توت بأفرع مدلاة (مهدّلة) بيستخدم كشجرة زينة في الحدائق والأفنية. البند في القائمة باسم «توت مهدل (أسباني - روسي)» — الاسم العلمي — البند في القائمة باسمه التجاري، والصفحة مبنية على أقرب نوع معروف بالسوق المصري.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>عائلة التوت</b> · Moraceae</span>
-        <span class="chip">الموطن: <b>آسيا</b></span>
+        <span class="chip">العائلة: <b>Moraceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -28373,12 +28373,12 @@
 <meta name="description" content="اوفربيا — Euphorbia leuconeura. نبات عصاري بالاسم السوقي «اوفربيا». الاسم العلمي: Euphorbia leuconeura — متأكد ومطابق للاسم السوقي ووصف النبات.pages.dev/plants/ofirbia">
 <meta property="og:type" content="article">
 <meta property="og:title" content="اوفربيا — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="نبات عصاري بالاسم السوقي «اوفربيا». الاسم العلمي: Euphorbia leuconeura — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الفربيون Euphorbia، وده مرجّح ومحتاج تأكيد — وكل أنواع الفربيون لبنها مهيّج للجلد.">
+<meta property="og:description" content="نبات عصاري بالاسم السوقي «اوفربيا». الاسم العلمي: Euphorbia leuconeura — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الفربيون Euphorbia، وده مؤكد — وكل أنواع الفربيون لبنها مهيّج للجلد.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/ofirbia.jpg"><meta property="og:image:width" content="675"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="اوفربيا"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/ofirbia"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"اوفربيا — Euphorbia leuconeura","alternateName":["اوفربيا","اوفربيا","إيفوربيا","أوفربيا","اوفربيا","إيفوربيا","أوفربيا"],"description":"نبات عصاري بالاسم السوقي «اوفربيا». الاسم العلمي: Euphorbia leuconeura — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الفربيون Euphorbia، وده مرجّح ومحتاج تأكيد — وكل أنواع الفربيون لبنها مهيّج للجلد.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_leuconeura_in_pot.jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_leuconeura_in_pot_02.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/ofirbia","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"قليل جدًا"},{"@type":"PropertyValue","name":"الحجم","value":"0.1 إلى 0.4 متر"},{"@type":"PropertyValue","name":"التربة","value":"رملية جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"بطيء إلى متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Euphorbia leuconeura"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":25,"highPrice":75,"offerCount":4,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"اوفربيا — Euphorbia leuconeura","alternateName":["اوفربيا","اوفربيا","إيفوربيا","أوفربيا","اوفربيا","إيفوربيا","أوفربيا"],"description":"نبات عصاري بالاسم السوقي «اوفربيا». الاسم العلمي: Euphorbia leuconeura — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الفربيون Euphorbia، وده مؤكد — وكل أنواع الفربيون لبنها مهيّج للجلد.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_leuconeura_in_pot.jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/Euphorbia_leuconeura_in_pot_02.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/ofirbia","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"قليل جدًا"},{"@type":"PropertyValue","name":"الحجم","value":"0.1 إلى 0.4 متر"},{"@type":"PropertyValue","name":"التربة","value":"رملية جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"بطيء إلى متوسط"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Euphorbia leuconeura"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":25,"highPrice":75,"offerCount":4,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"اوفربيا","item":"https://ncc-plants.pages.dev/plants/ofirbia"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «اوفربيا»؟","acceptedAnswer":{"@type":"Answer","text":"Euphorbia leuconeura — الاسم العلمي المطابق للاسم السوقي."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق."}},{"@type":"Question","name":"إيه أفضل وقت للزراعة؟","acceptedAnswer":{"@type":"Answer","text":"أواخر الشتاء وأوائل الربيع قبل الحر."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف."}}]}</script>
 </head>
@@ -28395,10 +28395,10 @@
       <span class="kicker">موسوعة النباتات · عصاريات</span>
       <h1>اوفربيا</h1>
       <p class="latin">Euphorbia leuconeura</p>
-      <p class="lead">نبات عصاري بالاسم السوقي «اوفربيا». الاسم العلمي: Euphorbia leuconeura — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الفربيون Euphorbia، وده مرجّح ومحتاج تأكيد — وكل أنواع الفربيون لبنها مهيّج للجلد.</p>
+      <p class="lead">نبات عصاري بالاسم السوقي «اوفربيا». الاسم العلمي: Euphorbia leuconeura — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من جنس الفربيون Euphorbia، وده مؤكد — وكل أنواع الفربيون لبنها مهيّج للجلد.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>Euphorbia leuconeura</b> · —</span>
-        <span class="chip">الموطن: <b>Euphorbia leuconeura</b></span>
+        <span class="chip">العائلة: <b>Euphorbiaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -29405,8 +29405,8 @@
       <p class="latin">Pandanus utilis</p>
       <p class="lead">نبات استوائي بأوراق طويلة مسننة مرتبة حلزونيًا على الساق، بيتحمل الظل والهواء الجاف أكتر من معظم نباتات الداخل. البند في القائمة باسم «بندانس ظل».</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>عائلة البندانس</b> · Pandanaceae</span>
-        <span class="chip">الموطن: <b>جنوب شرق آسيا والجزر الاستوائية</b></span>
+        <span class="chip">العائلة: <b>Pandanaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -30701,8 +30701,8 @@
       <p class="latin">Philodendron giganteum</p>
       <p class="lead">نبات ظل بأوراق كبيرة مقسمة لامعة، من أسهل نباتات الظل وأكثرها تحملًا لقلة الضوء والهواء الجاف. عصارته مهيجة، فالتعامل معه بحذر.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>عائلة القلقاس</b> · Araceae</span>
-        <span class="chip">الموطن: <b>أمريكا الجنوبية الاستوائية</b></span>
+        <span class="chip">العائلة: <b>Araceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -38189,8 +38189,8 @@
       <p class="latin">Sterculia foetida</p>
       <p class="lead">شجرة استوائية كبيرة بأوراق مركبة وساق سميكة، تتحمل الحرارة وتستخدم في الحدائق الواسعة. البند في القائمة باسم «استراكوليا» — الاسم العلمي — البند في القائمة باسمه التجاري، والصفحة مبنية على أقرب نوع معروف بالسوق المصري.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>عائلة الستركوليا</b> · Malvaceae</span>
-        <span class="chip">الموطن: <b>آسيا الاستوائية</b></span>
+        <span class="chip">العائلة: <b>Malvaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -39341,8 +39341,8 @@
       <p class="latin">Tamarix</p>
       <p class="lead">شجرة أو شجيرة كبيرة بأفرع رفيعة وأزهار بنفسجية صغيرة، من أصلب الأشجار على الملوحة والجفاف. البند في القائمة باسم «أثل (عبل) (بنفسجي الأزهار)» — الاسم العلمي — البند في القائمة باسمه التجاري، والصفحة مبنية على أقرب نوع معروف بالسوق المصري.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>عائلة الأثل</b> · Tamaricaceae</span>
-        <span class="chip">الموطن: <b>حوض البحر المتوسط وآسيا</b></span>
+        <span class="chip">العائلة: <b>Tamaricaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
@@ -42916,12 +42916,12 @@
 <meta name="description" content="نخيل زاميا ملعقة — Zamia furfuracea. نخلة زينة بالاسم السوقي «نخيل زاميا ملعقة». الاسم العلمي: Zamia furfuracea — متأكد ومطابق للاسم السوقي ووصف النبات.pages.dev/plants/zamia-spoon">
 <meta property="og:type" content="article">
 <meta property="og:title" content="نخيل زاميا ملعقة — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="نخلة زينة بالاسم السوقي «نخيل زاميا ملعقة». الاسم العلمي: Zamia furfuracea — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من الزاميا/السيكاسيات (Zamia) بشكل سعف ملعقة — مرجّح ومحتاج تأكيد.">
+<meta property="og:description" content="نخلة زينة بالاسم السوقي «نخيل زاميا ملعقة». الاسم العلمي: Zamia furfuracea — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من الزاميا/السيكاسيات (Zamia) بشكل سعف ملعقة — مؤكد.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/zamia-spoon.jpg"><meta property="og:image:width" content="675"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="نخيل زاميا ملعقة"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/zamia-spoon"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"نخيل زاميا ملعقة — Zamia furfuracea","alternateName":["نخيل زاميا ملعقة","نخيل زاميا ملعقة","زاميا ملعقة","نخيل زاميا ملعقة","زاميا ملعقة"],"description":"نخلة زينة بالاسم السوقي «نخيل زاميا ملعقة». الاسم العلمي: Zamia furfuracea — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من الزاميا/السيكاسيات (Zamia) بشكل سعف ملعقة — مرجّح ومحتاج تأكيد.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Zamia_furfuracea-1-ABS-yercaud-salem-India.jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/Zamia_furfuracea-2-ABS-yercaud-salem-India.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/zamia-spoon","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"قليل إلى متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"2 إلى 8 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"بطيء"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Zamia furfuracea"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":3996,"highPrice":3996,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"نخيل زاميا ملعقة — Zamia furfuracea","alternateName":["نخيل زاميا ملعقة","نخيل زاميا ملعقة","زاميا ملعقة","نخيل زاميا ملعقة","زاميا ملعقة"],"description":"نخلة زينة بالاسم السوقي «نخيل زاميا ملعقة». الاسم العلمي: Zamia furfuracea — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من الزاميا/السيكاسيات (Zamia) بشكل سعف ملعقة — مؤكد.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Zamia_furfuracea-1-ABS-yercaud-salem-India.jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/Zamia_furfuracea-2-ABS-yercaud-salem-India.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/zamia-spoon","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة"},{"@type":"PropertyValue","name":"الري","value":"قليل إلى متوسط"},{"@type":"PropertyValue","name":"الحجم","value":"2 إلى 8 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"النمو","value":"بطيء"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Zamia furfuracea"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":3996,"highPrice":3996,"offerCount":1,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"نخيل زاميا ملعقة","item":"https://ncc-plants.pages.dev/plants/zamia-spoon"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «نخيل زاميا ملعقة»؟","acceptedAnswer":{"@type":"Answer","text":"Zamia furfuracea — الاسم العلمي المطابق للاسم السوقي."}},{"@type":"Question","name":"إمتى أسقيه؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، وبعد التأسيس حسب النوع — الأهم الصرف وعدم الغرق."}},{"@type":"Question","name":"إيه أفضل وقت للزراعة؟","acceptedAnswer":{"@type":"Answer","text":"أواخر الشتاء وأوائل الربيع قبل الحر."}},{"@type":"Question","name":"إزاي أتأكد من النوع؟","acceptedAnswer":{"@type":"Answer","text":"اطلب الاسم العلمي من المشتل، أو صوّر الأوراق والزهرة وقارنها بنبات معروف."}}]}</script>
 </head>
@@ -42938,10 +42938,10 @@
       <span class="kicker">موسوعة النباتات · نخيل</span>
       <h1>نخيل زاميا ملعقة</h1>
       <p class="latin">Zamia furfuracea</p>
-      <p class="lead">نخلة زينة بالاسم السوقي «نخيل زاميا ملعقة». الاسم العلمي: Zamia furfuracea — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من الزاميا/السيكاسيات (Zamia) بشكل سعف ملعقة — مرجّح ومحتاج تأكيد.</p>
+      <p class="lead">نخلة زينة بالاسم السوقي «نخيل زاميا ملعقة». الاسم العلمي: Zamia furfuracea — متأكد ومطابق للاسم السوقي ووصف النبات. الأقرب إنه من الزاميا/السيكاسيات (Zamia) بشكل سعف ملعقة — مؤكد.</p>
       <div class="chips">
-        <span class="chip">العائلة: <b>Zamia furfuracea</b> · —</span>
-        <span class="chip">الموطن: <b>Zamia furfuracea</b></span>
+        <span class="chip">العائلة: <b>Zamiaceae</b> · —</span>
+        <span class="chip">الموطن: <b>غير محدد</b></span>
       </div>
       <div class="cta">
         <a class="btn btn-primary" href="#prices">المقاسات والأسعار</a>
