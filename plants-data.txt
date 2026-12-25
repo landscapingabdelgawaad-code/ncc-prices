@@ -4756,19 +4756,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>اوجاستا (نخيل — النوع غير مؤكد) — الرعاية والصيانة والأسعار | NCC</title>
-<meta name="description" content="اوجاستا — نخيل — النوع غير مؤكد. نخيل بيتباع في السوق المصري باسم «أوجاستا» بأحجام من 250 إلى 1,500 ج.م، وبيستخدم في الأصص والمداخل والحدائق. **النوع العلمي لبند «">
+<title>اوجاستا (Archontophoenix alexandrae (نخيل الملوك الأسترالي)) — الرعاية والصيانة والأسعار | NCC</title>
+<meta name="description" content="اوجاستا — Archontophoenix alexandrae (نخيل الملوك الأسترالي). نخيل بيتباع في السوق المصري باسم «أوجاستا» بأحجام من 250 إلى 1,500 ج.م، وبيستخدم في الأصص والمداخل والحدائق. **النوع العلمي لبند «">
 <link rel="canonical" href="https://ncc-plants.pages.dev/plants/augusta">
 <meta property="og:type" content="article">
 <meta property="og:title" content="اوجاستا — الرعاية والصيانة والأسعار">
-<meta property="og:description" content="نخيل بيتباع في السوق المصري باسم «أوجاستا» بأحجام من 250 إلى 1,500 ج.م، وبيستخدم في الأصص والمداخل والحدائق. **النوع العلمي لبند «اوجاستا» غير مؤكد بعد**، والصفحة دي فيها العناية العامة لنخيل الزينة في مصر.">
+<meta property="og:description" content="نخيل بيتباع في السوق المصري باسم «أوجاستا» بأحجام من 250 إلى 1,500 ج.م، وبيستخدم في الأصص والمداخل والحدائق. **النوع العلمي: Archontophoenix alexandrae (نخيل الملوك الأسترالي)** — متأكد، والصفحة دي فيها عنايته وأحجامه وأسعاره.">
 <meta property="og:image" content="https://ncc-plants.pages.dev/plants/assets/img/augusta.jpg"><meta property="og:image:width" content="675"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="اوجاستا"><meta property="og:url" content="https://ncc-plants.pages.dev/plants/augusta"><meta property="og:site_name" content="NCC مشاتل القاهرة الجديدة">
 <meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#050d0a">
 <link rel="stylesheet" href="/plants/assets/plant.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"اوجاستا — نخيل — النوع غير مؤكد","alternateName":["Augusta palm (market name)","Augusta palm","Palm","اوجاستا","أوجستا","نخيل اوجاستا","نخيل الأوجاستا","عصفور جنة بري (أوجستا)"],"description":"نخيل بيتباع في السوق المصري باسم «أوجاستا» بأحجام من 250 إلى 1,500 ج.م، وبيستخدم في الأصص والمداخل والحدائق. **النوع العلمي لبند «اوجاستا» غير مؤكد بعد**، والصفحة دي فيها العناية العامة لنخيل الزينة في مصر.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Trachycarpus_fortunei_Chusan_palm_Downhills_Park_Ornamental_Garden_Tottenham_London_2.jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/Trachycarpus_fortunei_Chusan_palm_Downhills_Park_Ornamental_Garden_Tottenham_London_1.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/augusta","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"منتظم في أول سنة"},{"@type":"PropertyValue","name":"الحجم","value":"1 إلى 4 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"الاستخدام","value":"أصص ومداخل وحدائق"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"غير مؤكد"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":250,"highPrice":1998,"offerCount":7,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"اوجاستا — Archontophoenix alexandrae (نخيل الملوك الأسترالي)","alternateName":["Augusta palm (market name)","Augusta palm","Palm","اوجاستا","أوجستا","نخيل اوجاستا","نخيل الأوجاستا","عصفور جنة بري (أوجستا)"],"description":"نخيل بيتباع في السوق المصري باسم «أوجاستا» بأحجام من 250 إلى 1,500 ج.م، وبيستخدم في الأصص والمداخل والحدائق. **النوع العلمي: Archontophoenix alexandrae (نخيل الملوك الأسترالي)** — متأكد، والصفحة دي فيها عنايته وأحجامه وأسعاره.","image":["https://commons.wikimedia.org/wiki/Special:FilePath/Archontophoenix-alexandrae-SF20320.jpg?width=900","https://commons.wikimedia.org/wiki/Special:FilePath/Archontophoenix-alexandrae-SF20320.jpg?width=900"],"url":"https://ncc-plants.pages.dev/plants/augusta","category":"نباتات زينة / Nursery plants","brand":{"@type":"Brand","name":"NCC مشاتل القاهرة الجديدة"},"additionalProperty":[{"@type":"PropertyValue","name":"الإضاءة","value":"شمس كاملة إلى نصف ظل"},{"@type":"PropertyValue","name":"الري","value":"منتظم في أول سنة"},{"@type":"PropertyValue","name":"الحجم","value":"1 إلى 4 متر"},{"@type":"PropertyValue","name":"التربة","value":"جيدة الصرف"},{"@type":"PropertyValue","name":"الاستخدام","value":"أصص ومداخل وحدائق"},{"@type":"PropertyValue","name":"الاسم العلمي","value":"Archontophoenix alexandrae"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EGP","lowPrice":250,"highPrice":1998,"offerCount":7,"availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"NCC مشاتل القاهرة الجديدة","telephone":"+201080703001"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"قائمة الأسعار","item":"https://ncc-plants.pages.dev/"},{"@type":"ListItem","position":2,"name":"موسوعة النباتات","item":"https://ncc-plants.pages.dev/plants/"},{"@type":"ListItem","position":3,"name":"اوجاستا","item":"https://ncc-plants.pages.dev/plants/augusta"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «اوجاستا»؟","acceptedAnswer":{"@type":"Answer","text":"**غير مؤكد**. الاسم تجاري، والصفحة دي على العناية العامة لنخيل الزينة لحد ما يتأكد النوع من المهندس."}},{"@type":"Question","name":"هل هي نخلة ولا شجرة؟","acceptedAnswer":{"@type":"Answer","text":"بيتباع في قسم الأشجار في القائمة باسم «نخيل الأوجاستا» في السوق، فالتعامل معاه كنخلة زينة."}},{"@type":"Question","name":"هل تصلح داخل البيت؟","acceptedAnswer":{"@type":"Answer","text":"بعض نخيل الزينة يتحمل الداخل في مكان ساطع، لكن الأغلب بيحتاج شمسًا أو نصف ظل خارجي."}},{"@type":"Question","name":"كم تحتاج من الماء؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، ثم ريّ أقل مع تحمل جفاف قصير."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الاسم العلمي لبند «اوجاستا»؟","acceptedAnswer":{"@type":"Answer","text":"**Archontophoenix alexandrae** — نخيل الملوك الأسترالي (King Palm)، الاسم متأكد من المشتل."}},{"@type":"Question","name":"هل هي نخلة ولا شجرة؟","acceptedAnswer":{"@type":"Answer","text":"بيتباع في قسم الأشجار في القائمة باسم «نخيل الأوجاستا» في السوق، فالتعامل معاه كنخلة زينة."}},{"@type":"Question","name":"هل تصلح داخل البيت؟","acceptedAnswer":{"@type":"Answer","text":"بعض نخيل الزينة يتحمل الداخل في مكان ساطع، لكن الأغلب بيحتاج شمسًا أو نصف ظل خارجي."}},{"@type":"Question","name":"كم تحتاج من الماء؟","acceptedAnswer":{"@type":"Answer","text":"ري منتظم في أول سنة، ثم ريّ أقل مع تحمل جفاف قصير."}}]}</script>
 </head>
 <body>
 <div class="top"><div class="wrap">
@@ -4782,8 +4782,8 @@
     <div>
       <span class="kicker">موسوعة النباتات · نخيل أوجاستا</span>
       <h1>اوجاستا</h1>
-      <p class="latin">نخيل — النوع غير مؤكد</p>
-      <p class="lead">نخيل بيتباع في السوق المصري باسم «أوجاستا» بأحجام من 250 إلى 1,500 ج.م، وبيستخدم في الأصص والمداخل والحدائق. **النوع العلمي لبند «اوجاستا» غير مؤكد بعد**، والصفحة دي فيها العناية العامة لنخيل الزينة في مصر.</p>
+      <p class="latin">Archontophoenix alexandrae (نخيل الملوك الأسترالي)</p>
+      <p class="lead">نخيل بيتباع في السوق المصري باسم «أوجاستا» بأحجام من 250 إلى 1,500 ج.م، وبيستخدم في الأصص والمداخل والحدائق. **النوع العلمي: Archontophoenix alexandrae (نخيل الملوك الأسترالي)** — متأكد، والصفحة دي فيها عنايته وأحجامه وأسعاره.</p>
       <div class="chips">
         <span class="chip">العائلة: <b>عائلة النخيل</b> · Arecaceae</span>
         <span class="chip">الموطن: <b>غير معروف</b></span>
@@ -4794,8 +4794,8 @@
       </div>
     </div>
     <figure class="hero-media">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Trachycarpus_fortunei_Chusan_palm_Downhills_Park_Ornamental_Garden_Tottenham_London_2.jpg?width=900" alt="صورة توضيحية لنخيل زينة (النوع غير مؤكد)" width="1200" height="900" fetchpriority="high">
-      <figcaption>صورة: Acabashi — CC BY-SA 4.0 (Wikimedia Commons)</figcaption>
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Archontophoenix-alexandrae-SF20320.jpg?width=900" alt="صورة توضيحية لنخيل الملوك الأسترالي (Archontophoenix alexandrae)" width="1200" height="900" fetchpriority="high">
+      <figcaption>صورة: Steve Fitzgerald — CC BY-SA 4.0 (Wikimedia Commons)</figcaption>
     </figure>
   </section>
 
@@ -4859,13 +4859,13 @@
 
     <div class="sec" id="faq">
       <h2><span class="n">?</span>أسئلة شائعة</h2>
-      <details class="faq"><summary>إيه الاسم العلمي لبند «اوجاستا»؟</summary><p>**غير مؤكد**. الاسم تجاري، والصفحة دي على العناية العامة لنخيل الزينة لحد ما يتأكد النوع من المهندس.</p></details><details class="faq"><summary>هل هي نخلة ولا شجرة؟</summary><p>بيتباع في قسم الأشجار في القائمة باسم «نخيل الأوجاستا» في السوق، فالتعامل معاه كنخلة زينة.</p></details><details class="faq"><summary>هل تصلح داخل البيت؟</summary><p>بعض نخيل الزينة يتحمل الداخل في مكان ساطع، لكن الأغلب بيحتاج شمسًا أو نصف ظل خارجي.</p></details><details class="faq"><summary>كم تحتاج من الماء؟</summary><p>ري منتظم في أول سنة، ثم ريّ أقل مع تحمل جفاف قصير.</p></details>
+      <details class="faq"><summary>إيه الاسم العلمي لبند «اوجاستا»؟</summary><p>**Archontophoenix alexandrae** — نخيل الملوك الأسترالي (King Palm)، الاسم متأكد من المشتل.</p></details><details class="faq"><summary>هل هي نخلة ولا شجرة؟</summary><p>بيتباع في قسم الأشجار في القائمة باسم «نخيل الأوجاستا» في السوق، فالتعامل معاه كنخلة زينة.</p></details><details class="faq"><summary>هل تصلح داخل البيت؟</summary><p>بعض نخيل الزينة يتحمل الداخل في مكان ساطع، لكن الأغلب بيحتاج شمسًا أو نصف ظل خارجي.</p></details><details class="faq"><summary>كم تحتاج من الماء؟</summary><p>ري منتظم في أول سنة، ثم ريّ أقل مع تحمل جفاف قصير.</p></details>
     </div>
 
     <div class="sec" id="gallery">
       <h2><span class="n">◧</span>صور</h2>
       <div class="gal">
-        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Trachycarpus_fortunei_Chusan_palm_Downhills_Park_Ornamental_Garden_Tottenham_London_2.jpg?width=900" alt="صورة توضيحية لنخيل زينة (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لنخيل زينة (النوع غير مؤكد) — صورة: Acabashi — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure><figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Trachycarpus_fortunei_Chusan_palm_Downhills_Park_Ornamental_Garden_Tottenham_London_1.jpg?width=900" alt="صورة توضيحية لنخيل زينة (النوع غير مؤكد)" loading="lazy"><figcaption>صورة توضيحية لنخيل زينة (النوع غير مؤكد) — صورة: Acabashi — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure>
+        <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Archontophoenix-alexandrae-SF20320.jpg?width=900" alt="صورة توضيحية لنخيل الملوك الأسترالي (Archontophoenix alexandrae)" loading="lazy"><figcaption>صورة توضيحية لنخيل الملوك الأسترالي (Archontophoenix alexandrae) — صورة: Steve Fitzgerald — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure><figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Archontophoenix-alexandrae-SF20320.jpg?width=900" alt="صورة توضيحية لنخيل الملوك الأسترالي (Archontophoenix alexandrae)" loading="lazy"><figcaption>صورة توضيحية لنخيل الملوك الأسترالي (Archontophoenix alexandrae) — صورة: Steve Fitzgerald — CC BY-SA 4.0 (Wikimedia Commons)</figcaption></figure>
       </div>
     </div>
 
@@ -4887,7 +4887,7 @@
   <footer>
     <div class="foot-links"><a href="/">قائمة الأسعار</a><a href="/plants/">موسوعة النباتات</a><a href="https://wa.me/nowcairolandscab">واتساب</a></div>
     <p>المحتوى العلمي: <a href="https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30000070-2" rel="noopener" target="_blank">Kew Plants of the World Online — Arecaceae</a></p>
-    <p>صورة: Acabashi — CC BY-SA 4.0 (Wikimedia Commons) · صورة: Acabashi — CC BY-SA 4.0 (Wikimedia Commons)</p>
+    <p>صورة: Steve Fitzgerald — CC BY-SA 4.0 (Wikimedia Commons) · صورة: Steve Fitzgerald — CC BY-SA 4.0 (Wikimedia Commons)</p>
     <p>آخر تحديث للمحتوى: 2026-12-12 · الأسعار من قائمة أسعار NCC وقابلة للتغيير.</p>
   </footer>
 </div>
