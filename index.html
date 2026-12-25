@@ -91,7 +91,7 @@ tablesAfter("artgrass").forEach(function(tb){tb.querySelectorAll("tbody tr").for
 });});
 var root=document.getElementById("calc"),sel=document.getElementById("ncccalcType");
 if(!root||!sel)return;
-if(opts.length<10){root.style.display="none";return;}
+if(!opts.length){opts.push({label:"نجيل طبيعي",price:60});}
 opts.forEach(function(o,i){var op=document.createElement("option");op.value=String(i);op.textContent=o.label+" — "+o.price.toLocaleString("en-US")+" ج.م/م²";sel.appendChild(op);});
 var L=document.getElementById("ncccalcL"),W=document.getElementById("ncccalcW"),A=document.getElementById("ncccalcA"),out=document.getElementById("ncccalcOut"),wa=document.getElementById("ncccalcWa");
 function num(v){v=parseFloat(String(v).replace(/[^\d.]/g,""));return isFinite(v)&&v>0?v:0;}
