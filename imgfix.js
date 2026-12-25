@@ -21,6 +21,10 @@
     "اجاتيا": { f: "Alcasar_russelia.JPG", s: "Russelia equisetiformis", c: "Alcasardasevil · CC BY-SA 3.0" },
     "أجلونيما": { f: "Aglaonema commutatum kz1.jpg", s: "Aglaonema commutatum", c: "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0" }
   };
+  // صور غلط على الموقع لازم تتستبدل (نفس الصنف، صورة صح)
+  var O = {
+    "اوجاستا": { f: "Archontophoenix-alexandrae-SF20320.jpg", s: "Archontophoenix alexandrae", c: "Wikimedia Commons · CC BY-SA 3.0" }
+  };
   function url(f) { return BASE + encodeURIComponent(f) + "?width=480"; }
 
   // الأسعار الفاضية في كتالوج الإضاءة تتكتب «السعر عند الطلب» بدل ما تفضل فاضية
@@ -46,8 +50,15 @@
       var nm = card.querySelector(".nm");
       if (!nm) continue;
       var name = (nm.textContent || "").trim();
-      var e = M[name];
+      var e = M[name] || O[name];
       if (!e) continue;
+      if (O[name]) {
+        var ex = ch.querySelector("img");
+        if (ex) { ex.src = url(e.f); ex.alt = name; }
+        var g = ch.querySelector("img.gi");
+        if (g) { g.src = url(e.f); g.setAttribute("data-credit", "File:" + e.f + " · " + e.c + " · Wikimedia Commons · " + e.s); }
+        continue;
+      }
       var img = document.createElement("img");
       img.src = url(e.f);
       img.alt = name;
