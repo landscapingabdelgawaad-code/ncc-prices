@@ -19,7 +19,22 @@
     "أجلونيما": { f: "Aglaonema commutatum kz1.jpg", s: "Aglaonema commutatum", c: "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0" }
   };
   function url(f) { return BASE + encodeURIComponent(f) + "?width=480"; }
+
+  // الأسعار الفاضية في كتالوج الإضاءة تتكتب «السعر عند الطلب» بدل ما تفضل فاضية
+  function fillAsk() {
+    var cells = document.querySelectorAll(".sprice");
+    for (var j = 0; j < cells.length; j++) {
+      var el = cells[j];
+      if (el.textContent.trim() === "" && !el.getAttribute("data-ask")) {
+        el.setAttribute("data-ask", "1");
+        el.className = (el.className ? el.className + " " : "") + "ask";
+        el.textContent = "السعر عند الطلب";
+      }
+    }
+  }
+
   function apply() {
+    fillAsk();
     var cards = document.querySelectorAll(".card");
     for (var i = 0; i < cards.length; i++) {
       var card = cards[i];
