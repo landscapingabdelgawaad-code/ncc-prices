@@ -16,6 +16,9 @@
     "موز": { f: "Musa acuminata in india01.jpg", s: "Musa acuminata", c: "Miya.m · CC BY-SA 3.0" },
     "عنب": { f: "Cabernet Sauvignon Gaillac.jpg", s: "Vitis vinifera", c: "Wikimedia Commons · CC BY-SA 3.0" },
     "كاكا": { f: "Kaki 20041002.jpg", s: "Diospyros kaki", c: "Sphl · CC BY-SA 3.0" },
+    "فتنة": { f: "Extremosa (Lagerstroemia indica) em um fim de tarde em Bagé-RS - 55013179934.jpg", s: "Lagerstroemia indica", c: "Gabriel Collares · CC BY 4.0" },
+    "قطيفة": { f: "Tagetes_x_erecta1.jpg", s: "Tagetes erecta", c: "Wikimedia Commons · CC BY-SA 3.0" },
+    "اجاتيا": { f: "Alcasar_russelia.JPG", s: "Russelia equisetiformis", c: "Alcasardasevil · CC BY-SA 3.0" },
     "أجلونيما": { f: "Aglaonema commutatum kz1.jpg", s: "Aglaonema commutatum", c: "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0" }
   };
   function url(f) { return BASE + encodeURIComponent(f) + "?width=480"; }
