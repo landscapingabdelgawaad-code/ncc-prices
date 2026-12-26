@@ -69,7 +69,7 @@ nav.sections a{display:inline-block;margin:4px 6px 4px 0;padding:6px 10px;border
 <a class="ncccalc-btn" id="ncccalcWa" href="#" target="_blank" rel="noopener">ابعت الحسبة على واتساب</a>
 <a class="ncccalc-btn ncccalc-ghost" href="/s/lawn.html">شوف قسم المسطحات الخضراء</a>
 </div>
-<p class="ncccalc-note">السعر للمتر المربع، والكمية بتشمل نسبة هالك بسيطة (5%). اللفة التقديرية 0.5 م²، والحسبة تقديرية — بنأكد المقاس والتوفر والتوصيل معاك قبل التنفيذ.</p>
+<p class="ncccalc-note">السعر للمتر المربع، والكمية بتشمل نسبة هالك بسيطة (5%). اللفة التقديرية <span class="rollSize"></span> م²، والحسبة تقديرية — بنأكد المقاس والتوفر والتوصيل معاك قبل التنفيذ.</p>
 </section>
 <style>
 .ncccalc{margin:18px 0 10px;padding:18px;border:1px solid rgba(158,214,190,.22);border-radius:16px;background:linear-gradient(180deg,#0d241c,#08160f)}
@@ -97,8 +97,10 @@ nav.sections a{display:inline-block;margin:4px 6px 4px 0;padding:6px 10px;border
 .ncccalc-ghost{background:transparent;color:#6ef3c5;border:1px solid rgba(110,243,197,.4)}
 .ncccalc-note{margin:10px 0 0;font-size:12px;color:#8fae9f}
 </style>
+<script src="/js/lawn-calc.js"></script>
 <script>(function(){try{
 var BRAND="مشتل الشروق النموذجي (NCC)",PHONE="201080703003";
+document.querySelectorAll('.rollSize').forEach(function(e){e.textContent=LAWN.ROLL_SIZE;});
 function tablesAfter(id){var h=document.getElementById(id);if(!h)return[];var out=[],el=h.nextElementSibling;while(el&&el.tagName!=="H3"){if(el.tagName==="TABLE")out.push(el);el=el.nextElementSibling;}return out;}
 function priceOf(t){var m=String(t).match(/([\d,]{2,})\s*ج\.م/);return m?parseInt(m[1].replace(/,/g,""),10):0;}
 var opts=[];
@@ -130,8 +132,8 @@ function calc(){
  var o=opts[parseInt(sel.value,10)||0],l=num(L.value),w=num(W.value);
  var area=(l>0&&w>0)?Math.round(l*w*10)/10:num(A.value);
  if(!o||!(area>0)){out.innerHTML='<p class="ncccalc-hint">اكتب الطول والعرض، أو المساحة على طول.</p>';wa.href="#";return;}
- var qty=Math.round(area*1.05*10)/10;var rolls=Math.ceil(qty/0.5);var cost=Math.round(qty*o.price);
- out.innerHTML='<div class="ncccalc-cell"><span>المساحة</span><b>'+fmt(area)+'</b><small>م²</small></div><div class="ncccalc-cell"><span>الكمية المطلوبة (مع هالك 5%)</span><b>'+fmt(qty)+'</b><small>م²</small></div><div class="ncccalc-cell"><span>لفات تقديرية</span><b>'+rolls+'</b><small>لفة</small></div><div class="ncccalc-cell ncccalc-cost"><span>السعر التقديري</span><b>'+fmt(cost)+'</b><small>جنيه</small></div><p class="ncccalc-qty">الكمية المطلوبة '+fmt(qty)+' م² بعد هالك 5% (~'+rolls+' لفة تقديرية، اللفة 0.5 م²)</p>';
+ var r=LAWN.compute(area,o.price),qty=r.qty,rolls=r.rolls,cost=r.cost;
+ out.innerHTML='<div class="ncccalc-cell"><span>المساحة</span><b>'+fmt(area)+'</b><small>م²</small></div><div class="ncccalc-cell"><span>الكمية المطلوبة (مع هالك 5%)</span><b>'+fmt(qty)+'</b><small>م²</small></div><div class="ncccalc-cell"><span>لفات تقديرية</span><b>'+rolls+'</b><small>لفة</small></div><div class="ncccalc-cell ncccalc-cost"><span>السعر التقديري</span><b>'+fmt(cost)+'</b><small>جنيه</small></div><p class="ncccalc-qty">الكمية المطلوبة '+fmt(qty)+' م² بعد هالك 5% (~'+rolls+' لفة تقديرية، اللفة '+LAWN.rollLabel()+')</p>';
  var msg="السلام عليكم، حسبة نجيل من موقع "+BRAND+":\nالنوع: "+o.label+" ("+o.price+" جنيه للمتر)\nالمساحة: "+fmt(area)+" متر مربع\nالكمية المطلوبة (مع هالك 5%): "+fmt(qty)+" م² (~"+rolls+" لفة)\nالسعر التقديري: "+fmt(cost)+" جنيه\nعايز أتأكد من التوفر والمقاس.";
  wa.href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg);
 }
@@ -236,6 +238,7 @@ const s=document.createElement('style');s.textContent=css;document.head.appendCh
 const b=document.createElement('script');b.src=URL.createObjectURL(new Blob([js],{type:'text/javascript'}));document.body.appendChild(b);})();
 </script></div><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4528bca52699428da23603c1c8c61387"}'></script>
 
+<script src="/js/lawn-calc.js"></script>
 <style>
 .lcalc{margin:26px auto;max-width:980px;padding:20px 18px;border:1px solid rgba(158,214,190,.25);border-radius:18px;background:linear-gradient(180deg,#0d241c,#071410);color:#ece6d6;font-family:'IBM Plex Sans Arabic',Alexandria,system-ui,sans-serif}
 .lcalc h2{margin:0 0 6px;font-size:20px;color:#ece6d6}
@@ -275,14 +278,14 @@ function buildCalc(opts){
    +'</div>'
    +'<div class="lcalc-out" id="lcOut" aria-live="polite">اكتب الطول والعرض، أو المساحة على طول.</div>'
    +'<div class="lcalc-actions"><a class="lcalc-btn" id="lcWa" href="#" target="_blank" rel="noopener">ابعت الحسبة على واتساب</a><a class="lcalc-btn lcalc-ghost" href="/s/lawn.html">شوف قسم المسطحات الخضراء</a></div>'
-   +'<p class="lcalc-note">السعر للمتر المربع، والكمية بتشمل نسبة هالك 5%. اللفة التقديرية 0.5 م²، والحسبة تقديرية — بنأكد المقاس والتوفر والتوصيل معاك قبل التنفيذ.</p>';
+   +'<p class="lcalc-note">السعر للمتر المربع، والكمية بتشمل نسبة هالك 5%. اللفة التقديرية "+LAWN.rollLabel()+" م²، والحسبة تقديرية — بنأكد المقاس والتوفر والتوصيل معاك قبل التنفيذ.</p>';
   var sel=d.querySelector("#lcType");
   opts.forEach(function(o,i){var op=document.createElement("option");op.value=String(o.price);op.textContent=o.label;sel.appendChild(op);});
   function calc(){
     var L=parseFloat(d.querySelector("#lcL").value)||0,W=parseFloat(d.querySelector("#lcW").value)||0,A=parseFloat(d.querySelector("#lcA").value)||0;
     var area=A>0?A:(L>0&&W>0?L*W:0);var out=d.querySelector("#lcOut");
     if(!area){out.textContent="اكتب الطول والعرض، أو المساحة على طول.";d.querySelector("#lcWa").href="#";return;}
-    var price=parseFloat(sel.value)||0,need=area*1.05,rolls=Math.ceil(need/0.5),total=Math.round(need*price);
+    var price=parseFloat(sel.value)||0,r=LAWN.compute(area,price),need=r.qty,rolls=r.rolls,total=r.cost;
     out.innerHTML="المساحة <b>"+area.toFixed(1)+" م²</b> · بعد الهالك 5% <b>"+need.toFixed(1)+" م²</b> · يعني <b>"+rolls+"</b> لفة تقديرية (0.5 م² للفة) · التقدير <b>"+total.toLocaleString("en-US")+" ج.م</b>";
     d.querySelector("#lcWa").href="https://wa.me/"+PHONE+"?text="+encodeURIComponent("عايز أعرف سعر النجيل: "+area.toFixed(1)+" م² (بعد الهالك "+need.toFixed(1)+" م²) — التقدير "+total.toLocaleString("en-US")+" ج.م. "+BRAND);
   }
