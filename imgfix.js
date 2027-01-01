@@ -42,6 +42,7 @@
 
   function apply() {
     fillAsk();
+    try{mashalPhotos();}catch(e){}
     var cards = document.querySelectorAll(".card");
     for (var i = 0; i < cards.length; i++) {
       var card = cards[i];
@@ -89,6 +90,71 @@
   try {
     new MutationObserver(function () { apply(); }).observe(document.documentElement, { childList: true, subtree: true });
   } catch (e) {}
+
+
+  /* ===== صور كتالوج مشتل (أسماء إنجليزي) — /s/mashal-plants =====
+     الصور من صفحات المنتجات نفسها على mashtalegypt.com، والخريطة في /mp-map.js.
+     السيرفر بيمنع الهوت‌لينك بالـReferer، فالصور بتتحمّل بـ referrerpolicy="no-referrer". */
+  var MP_CSS = "table.mpt td.ph{width:76px;padding:4px 6px}" +
+    "table.mpt td.ph a{display:block;line-height:0}" +
+    "table.mpt td.ph img{width:68px;height:68px;object-fit:cover;border-radius:8px;background:#fff;border:1px solid #1d3a2c}" +
+    "@media(max-width:520px){table.mpt td.ph{width:56px}table.mpt td.ph img{width:50px;height:50px}}";
+
+  function mashalPhotos() {
+    if (location.pathname.replace(/\/+$/, "") !== "/s/mashal-plants") return;
+    var map = window.MP_MAP;
+    if (!map) {
+      if (window.__mpLoading) return;
+      window.__mpLoading = 1;
+      var sc = document.createElement("script");
+      sc.src = "/mp-map.js";
+      sc.onload = function () { window.__mpLoading = 0; mashalPhotos(); };
+      sc.onerror = function () { window.__mpLoading = 0; };
+      document.head.appendChild(sc);
+      return;
+    }
+    var tbl = document.querySelector("table");
+    if (!tbl || tbl.getAttribute("data-mp") === "1") return;
+    tbl.setAttribute("data-mp", "1");
+    tbl.className = (tbl.className ? tbl.className + " " : "") + "mpt";
+    var st = document.createElement("style");
+    st.textContent = MP_CSS;
+    document.head.appendChild(st);
+    var head = tbl.querySelector("thead tr");
+    if (head && !head.querySelector("th.ph")) {
+      var th = document.createElement("th");
+      th.className = "ph";
+      th.textContent = "صورة";
+      head.insertBefore(th, head.firstChild);
+    }
+    var rows = tbl.querySelectorAll("tbody tr");
+    for (var i = 0; i < rows.length; i++) {
+      var row = rows[i];
+      if (row.querySelector("td.ph")) continue;
+      var nmEl = row.querySelector("strong");
+      if (!nmEl) continue;
+      var name = (nmEl.textContent || "").trim();
+      var u = map[name];
+      var td = document.createElement("td");
+      td.className = "ph";
+      if (u) {
+        var a = document.createElement("a");
+        a.href = u;
+        a.target = "_blank";
+        a.rel = "noopener";
+        var im = document.createElement("img");
+        im.src = u;
+        im.alt = name;
+        im.loading = "lazy";
+        im.decoding = "async";
+        im.setAttribute("referrerpolicy", "no-referrer");
+        im.onerror = function () { this.style.display = "none"; };
+        a.appendChild(im);
+        td.appendChild(a);
+      }
+      row.insertBefore(td, row.firstChild);
+    }
+  }
 
   /* ===== حاسبة احتياج النجيل (قسم المسطحات والنجيل الصناعي) =====
      الأسعار كلها من قائمة الأسعار نفسها: نجيل طبيعي 60 ج/م²،
