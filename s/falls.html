@@ -18,13 +18,111 @@ th{background:#0d1f16;color:#9fe8c0}
 nav.sections a{display:inline-block;margin:4px 6px 4px 0;padding:6px 10px;border:1px solid #1d3a2c;border-radius:999px;text-decoration:none}
 .contact{background:#0d1f16;border:1px solid #1d3a2c;border-radius:12px;padding:14px 16px;margin:24px 0}
 .applink{display:inline-block;background:#0f6b3f;color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:#0b1a13;border:1px solid #17301f;border-radius:12px;padding:12px 14px}
+.ch{display:flex;align-items:flex-start;gap:12px;border-bottom:1px solid #142a1e;padding-bottom:8px;margin-bottom:6px}
+.ch img{width:84px;height:84px;object-fit:cover;border-radius:10px;background:#fff;flex:0 0 auto}
+.ch .nm{font-weight:700;font-size:1.02rem}
+.ch .sub{color:#8fb3a1;font-size:.88rem}
+.rw{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:5px 0;border-top:1px solid #142a1e}
+.rw .sz{color:#bfe9d2}
+.rw .pr{font-weight:700;color:#fff;white-space:nowrap}
+.rw .pr.ask{color:#ffd479}
+
+/* --- lightbox + bigger card image (23-12-2026) --- */
+.ch{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.ch img{width:100%;height:260px;object-fit:cover;border-radius:10px;cursor:zoom-in;background:#0b1410;padding:6px}
+.ch img[src=""]{display:none}
+@media(max-width:640px){.ch img{height:240px}}
+#lbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:99999;align-items:center;justify-content:center;padding:10px;cursor:zoom-out}
+#lbox img{max-width:100%;max-height:100%;border-radius:8px;background:#fff}
+
+/* --- حاسبة احتياج النجيل (25-12-2026) --- */
+.calc{background:#0b1a13;border:1px solid #1d3a2c;border-radius:14px;padding:16px;margin:18px 0 22px}
+.calc h2{border:0;margin:0 0 6px;padding:0;font-size:1.15rem}
+.calc .hint{color:#8fb3a1;font-size:.92rem;margin:.2em 0 .9em}
+.calc .fld{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.calc label{display:flex;flex-direction:column;gap:6px;font-size:.92rem;color:#bfe9d2}
+.calc input,.calc select{background:#07140e;color:#e8fff3;border:1px solid #1d3a2c;border-radius:10px;padding:11px 12px;font:inherit;min-height:46px;width:100%}
+.calc input[type=number]{direction:ltr;text-align:left}
+.calc .out{margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.calc .cell{background:#0d1f16;border:1px solid #17301f;border-radius:12px;padding:10px 12px}
+.calc .cell span{display:block;color:#8fb3a1;font-size:.8rem}
+.calc .cell b{font-size:1.25rem;color:#fff}
+.calc .cell small{color:#9fe8c0}
+.calc .go{margin-top:14px}
+.calc a.wa{display:inline-block;background:#0f6b3f;color:#fff;padding:11px 16px;border-radius:10px;text-decoration:none;min-height:44px}
+.calc .note{color:#8fb3a1;font-size:.85rem;margin:.9em 0 0}
+@media(max-width:640px){.calc .fld{grid-template-columns:1fr}}
+
 </style></head><body><div class="wrap"><p class="muted"><a href="/">قائمة الأسعار</a> › الشلالات</p>
 <h1>أسعار الشلالات — مشتل الشروق النموذجي (NCC)</h1>
-<p>1 صنف في قسم الشلالات، بأسعار من 10,000 إلى 10,000 جنيه مصري.</p>
+<p>1 صنف في قسم الشلالات بأسعار من 10,000 إلى 15,000 جنيه مصري، بالإضافة إلى 8 موديلات شلالات بالصور — السعر عند الطلب حسب المقاس والتنفيذ.</p>
 <p><a class="applink" href="/#falls">افتح القائمة التفاعلية (بحث وطلب)</a></p>
 <table><thead><tr><th>الصنف</th><th>المقاسات والأسعار (ج.م)</th></tr></thead><tbody><tr><td><strong dir="auto">شلالات</strong></td><td class="sizes"><span dir="auto">مقاسات متنوعة · السعر حسب الحجم</span> — 10,000 ج.م</td></tr></tbody></table>
+<h2>موديلات الشلالات (8)</h2>
+<div class="grid"><div class="card"><div class="ch"><img src="/img/falls-01.jpg" alt="شلال جداري بثلاث فتحات — حجر طبيعي · 3 فتحات مياه" loading="lazy" decoding="async"><div><div class="nm">شلال جداري بثلاث فتحات</div><div class="sub">حجر طبيعي · 3 فتحات مياه</div></div></div><div class="rw"><span class="sz">مقاسات حسب الطلب</span><span class="pr ask">السعر عند الطلب</span></div></div><div class="card"><div class="ch"><img src="/img/falls-02.jpg" alt="شلال ثلاث أعمدة رخام — أعمدة رخام أبيض · مدخل" loading="lazy" decoding="async"><div><div class="nm">شلال ثلاث أعمدة رخام</div><div class="sub">أعمدة رخام أبيض · مدخل</div></div></div><div class="rw"><span class="sz">مقاسات حسب الطلب</span><span class="pr ask">السعر عند الطلب</span></div></div><div class="card"><div class="ch"><img src="/img/falls-03.jpg" alt="شلال متدرّج ثلاث درجات — حجر رملي · 3 درجات" loading="lazy" decoding="async"><div><div class="nm">شلال متدرّج ثلاث درجات</div><div class="sub">حجر رملي · 3 درجات</div></div></div><div class="rw"><span class="sz">مقاسات حسب الطلب</span><span class="pr ask">السعر عند الطلب</span></div></div><div class="card"><div class="ch"><img src="/img/falls-04.jpg" alt="شلال أعمدة بأحواض مربعة — 3 أعمدة رخام · أحواض مربعة" loading="lazy" decoding="async"><div><div class="nm">شلال أعمدة بأحواض مربعة</div><div class="sub">3 أعمدة رخام · أحواض مربعة</div></div></div><div class="rw"><span class="sz">مقاسات حسب الطلب</span><span class="pr ask">السعر عند الطلب</span></div></div><div class="card"><div class="ch"><img src="/img/falls-05.jpg" alt="شلال أعمدة حجرية — أعمدة حجرية متفاوتة الارتفاع" loading="lazy" decoding="async"><div><div class="nm">شلال أعمدة حجرية</div><div class="sub">أعمدة حجرية متفاوتة الارتفاع</div></div></div><div class="rw"><span class="sz">مقاسات حسب الطلب</span><span class="pr ask">السعر عند الطلب</span></div></div><div class="card"><div class="ch"><img src="/img/falls-06.jpg" alt="شلال جداري موزاييك — جداري · إضاءة LED" loading="lazy" decoding="async"><div><div class="nm">شلال جداري موزاييك</div><div class="sub">جداري · إضاءة LED</div></div></div><div class="rw"><span class="sz">مقاسات حسب الطلب</span><span class="pr ask">السعر عند الطلب</span></div></div><div class="card"><div class="ch"><img src="/img/falls-07.jpg" alt="شلال حجري أسود — حجر أسود · حوض مستطيل" loading="lazy" decoding="async"><div><div class="nm">شلال حجري أسود</div><div class="sub">حجر أسود · حوض مستطيل</div></div></div><div class="rw"><span class="sz">مقاسات حسب الطلب</span><span class="pr ask">السعر عند الطلب</span></div></div><div class="card"><div class="ch"><img src="/img/falls-08.jpg" alt="شلال دائري بأربع كرات — حجر فاتح · 4 كرات" loading="lazy" decoding="async"><div><div class="nm">شلال دائري بأربع كرات</div><div class="sub">حجر فاتح · 4 كرات</div></div></div><div class="rw"><span class="sz">مقاسات حسب الطلب</span><span class="pr ask">السعر عند الطلب</span></div></div></div>
 <div class="contact"><strong>مشتل الشروق النموذجي — NCC</strong><br>هاتف وواتساب: <a href="tel:+201080703003">01080703003</a><br>
 العنوان: Orabi Rd، الشروق، القاهرة 11111، مصر<br>
 المواعيد: يوميًا من 8 صباحًا إلى 11 مساءً<br>
 مناطق الخدمة: الشروق · القاهرة الجديدة · مدينتي · الرحاب · العاصمة الإدارية · مدينة نصر · القاهرة<br><span class="muted">الأسعار بالجنيه المصري وقابلة للتغيير؛ أكّد السعر النهائي والنقل والزراعة عند الطلب.</span></div>
-<p class="muted">أقسام أخرى: <a href="/s/fiberglass">قصاري فيبرجلاس</a> · <a href="/s/trees">أشجار وشجيرات</a> · <a href="/s/shrubs">شجيرات</a> · <a href="/s/grass">حشائش الزينة</a> · <a href="/s/cover">المغطيات الأرضية</a> · <a href="/s/climb">المتسلقات</a> · <a href="/s/succ">الصبارات والعصاريات</a> · <a href="/s/palms">النخيل وأشباه النخيل</a> · <a href="/s/shade">نباتات الظل</a> · <a href="/s/lawn">المسطحات الخضراء</a> · <a href="/s/artgrass">النجيل الصناعي</a> · <a href="/s/pots">الأحواض والقصاري</a> · <a href="/s/chem">المبيدات والأسمدة</a> · <a href="/s/services">خدمات</a> · <a href="/s/design">التصميم والمكتب الفني</a> · <a href="/s/hardscape">الهاردسكيب</a> · <a href="/s/irrigation">شبكات الري</a> · <a href="/s/planting">أعمال الزراعة وتجهيز التربة</a> · <a href="/s/maintenance">الصيانة والرعاية</a> · <a href="/s/supply">التوريدات للمشروعات</a> · <a href="/s/mashal-plants">عروض مشتل أونلاين — نباتات</a> · <a href="/s/mashal-supplies">عروض مشتل أونلاين — لوازم ومستلزمات</a> · <a href="/s/mashal-pots">عروض مشتل أونلاين — قصاري وأحواض</a> · <a href="/s/mashal-gifts">عروض مشتل أونلاين — هدايا وورش وقسائم</a></p></div></body></html>
+<p class="muted">أقسام أخرى: <a href="/s/fiberglass">قصاري فيبرجلاس</a> · <a href="/s/trees">أشجار وشجيرات</a> · <a href="/s/shrubs">شجيرات</a> · <a href="/s/grass">حشائش الزينة</a> · <a href="/s/cover">المغطيات الأرضية</a> · <a href="/s/climb">المتسلقات</a> · <a href="/s/succ">الصبارات والعصاريات</a> · <a href="/s/palms">النخيل وأشباه النخيل</a> · <a href="/s/shade">نباتات الظل</a> · <a href="/s/lawn">المسطحات الخضراء</a> · <a href="/s/artgrass">النجيل الصناعي</a> · <a href="/s/pots">الأحواض والقصاري</a> · <a href="/s/chem">المبيدات والأسمدة</a> · <a href="/s/services">خدمات</a> · <a href="/s/design">التصميم والمكتب الفني</a> · <a href="/s/hardscape">الهاردسكيب</a> · <a href="/s/irrigation">شبكات الري</a> · <a href="/s/planting">أعمال الزراعة وتجهيز التربة</a> · <a href="/s/maintenance">الصيانة والرعاية</a> · <a href="/s/supply">التوريدات للمشروعات</a> · <a href="/s/mashal-plants">عروض مشتل أونلاين — نباتات</a> · <a href="/s/mashal-supplies">عروض مشتل أونلاين — لوازم ومستلزمات</a> · <a href="/s/mashal-pots">عروض مشتل أونلاين — قصاري وأحواض</a> · <a href="/s/mashal-gifts">عروض مشتل أونلاين — هدايا وورش وقسائم</a></p></div><style>
+.ordb{display:inline-block;background:#0f6b3f;color:#fff;border-radius:7px;padding:2px 8px;font-size:11px;text-decoration:none;margin:2px 4px;white-space:nowrap}
+.ordb:hover{background:#148a51}
+</style><script>(function(){try{
+var BRAND="مشتل الشروق النموذجي (NCC)",TEL="201080703003",ORDER_TEL="201014822210";
+function wa(t,isOrder){return "https://wa.me/"+(isOrder?ORDER_TEL:TEL)+"?text="+encodeURIComponent(t);}
+function apply(){
+document.querySelectorAll(".card").forEach(function(card){
+ if(card.getAttribute("data-ord")||card.querySelector(".ord"))return;card.setAttribute("data-ord","1");
+ var img=card.querySelector(".ch img");
+ if(img&&!img.closest("a")){var a=document.createElement("a");a.href=img.getAttribute("src");a.target="_blank";a.rel="noopener";img.parentNode.insertBefore(a,img);a.appendChild(img);}
+ var nm=card.querySelector(".nm"),name=nm?nm.textContent.trim():"";
+ card.querySelectorAll(".rw").forEach(function(rw){
+  if(rw.querySelector(".ordb"))return;
+  var sz=rw.querySelector(".sz"),pr=rw.querySelector(".pr");
+  var sizeTxt=sz?sz.textContent.trim():"",priceTxt=pr?pr.textContent.trim():"";
+  var has=pr&&/ج.م/.test(priceTxt);
+  var col=card.getAttribute("data-selected-color");
+  var b=document.createElement("a");b.className="ordb";b.target="_blank";b.rel="noopener";
+  b.textContent=has?"اطلب على واتساب":"استفسار";
+  b.href=wa(has?("السلام عليكم، عايز أطلب من "+BRAND+": "+name+" — "+sizeTxt+" — "+priceTxt+(col?" — اللون: "+col:"")):("السلام عليكم، عايز أعرف سعر "+name+" — "+sizeTxt),has);
+  rw.appendChild(b);
+ });
+});
+document.querySelectorAll("td.sizes").forEach(function(td){
+ if(td.getAttribute("data-ord"))return;td.setAttribute("data-ord","1");
+ var st=td.parentNode.querySelector("strong"),name=st?st.textContent.trim():"";
+ td.innerHTML=td.innerHTML.split(/<br\s*\/?>/i).map(function(line){
+  if(!line.trim())return line;
+  var plain=line.replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+  var has=/([\d,]{3,})\s*ج\.م/.test(plain);
+  var b=' <a class="ordb" target="_blank" rel="noopener" href="'+wa(has?("السلام عليكم، عايز أطلب من "+BRAND+": "+name+" — "+plain):("السلام عليكم، عايز أعرف سعر "+name+" — "+plain),has)+'">'+(has?"اطلب":"استفسار")+'</a>';
+  return line+b;
+ }).join("<br>");
+});
+}
+apply();setTimeout(apply,400);setTimeout(apply,1200);setTimeout(apply,2500);
+window.addEventListener("load",apply);
+try{new MutationObserver(function(){clearTimeout(window.__ordT);window.__ordT=setTimeout(apply,250);}).observe(document.body,{childList:true,subtree:true});}catch(e){}
+}catch(e){}})();</script><style>
+#nccship{margin:26px 0 0;padding:14px 16px;border-top:1px solid #dfe8e0;background:#fff;text-align:center;font-size:13.5px;line-height:2}
+#nccship a{color:#1F7939;text-decoration:none;font-weight:700;margin:0 6px;display:inline-block}
+#nccship a:hover{text-decoration:underline}
+#nccship .sep{color:#9db3a4}
+</style>
+<div id="nccship"><a href="/shipping.html">سياسة الشحن والتوصيل</a><span class="sep">·</span><a href="https://ncc-plants-chat-v2.pages.dev">دليل النباتات — اسأل عن نباتك</a></div>
+<script>(function(){try{var n=document.querySelector("nav.sections");if(n&&!n.querySelector('a[href="/shipping.html"]')){var a=document.createElement("a");a.href="/shipping.html";a.textContent="سياسة الشحن والتوصيل";n.appendChild(a);}}catch(e){}})();</script><script id="nccimgfix" src="/imgfix.js" defer></script><div id="lbox" role="dialog" aria-label="عرض الصورة"><img id="lboximg" alt=""></div>
+<script>
+(function(){var b=document.getElementById('lbox'),im=document.getElementById('lboximg');
+function open(src){im.src=src;b.style.display='flex';}
+function close(){b.style.display='none';im.removeAttribute('src');}
+document.querySelectorAll('.card img').forEach(function(el){
+  if(!el.getAttribute('src')){el.style.display='none';return;}
+  el.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();open(el.getAttribute('src'));});
+});
+b.addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script></body></html>
