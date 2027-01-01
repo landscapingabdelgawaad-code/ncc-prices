@@ -15,7 +15,7 @@
 /* تصحيح أرقام الهيرو من index.json — البناء بيحط الأرقام في الصفحة، والسكربت ده بيثبّتها لو اتغيّرت */
 (function(){
   function fix(){
-    var map={"سعر معلن":"1,977","صنف":"1,285","أقسام":"28","قسم":"28","قسمًا":"28"};
+    var map={"سعر معلن":"1,980","صنف":"1,288","أقسام":"28","قسم":"28","قسمًا":"28"};
     var n=0;
     document.querySelectorAll('#root li').forEach(function(li){
       var sp=li.querySelector('span'),b=li.querySelector('b');
