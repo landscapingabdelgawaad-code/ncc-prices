@@ -147,7 +147,6 @@
         im.alt = name;
         im.loading = "lazy";
         im.decoding = "async";
-        im.setAttribute("referrerpolicy", "no-referrer");
         im.onerror = function () { this.style.display = "none"; };
         a.appendChild(im);
         td.appendChild(a);
