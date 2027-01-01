@@ -21,7 +21,6 @@ window.MP_MAP={
 "Apricot": "https://www.mashtalegypt.com/media/05202021-Apricots.png",
 "Arabian Jasmine": "https://www.mashtalegypt.com/media/jjgf-1024x833.jpg",
 "Areca Palm": "https://www.mashtalegypt.com/media/IMG_1932-1024x1024.jpg",
-"Pre-potted Areca Palm": "https://www.mashtalegypt.com/media/Areca-outdoor.png",
 "Arrowroot": "https://www.mashtalegypt.com/media/IMG_1288-1024x780.jpg",
 "Foxtail Fern": "https://www.mashtalegypt.com/media/Foxtail-Fern-update-1024x1024.jpg",
 "Australian Cabbage Palm": "https://www.mashtalegypt.com/media/australian-cabbage-palm.jpg",
