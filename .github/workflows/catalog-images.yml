@@ -1,0 +1,54 @@
+name: catalog-images
+
+on:
+  push:
+    paths:
+      - 'catalog-images.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --quiet pillow
+      - name: fetch and optimise
+        run: |
+          python3 - <<'PY'
+          import json, os, io, urllib.request
+          from PIL import Image
+          items = json.load(open('catalog-images.json', encoding='utf-8'))
+          os.makedirs('img/mp', exist_ok=True)
+          ok = fail = 0
+          for it in items:
+              dst = 'img/mp/mp-%s.jpg' % it['id']
+              if os.path.exists(dst) and os.path.getsize(dst) > 2000:
+                  ok += 1
+                  continue
+              try:
+                  req = urllib.request.Request(it['url'], headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
+                  raw = urllib.request.urlopen(req, timeout=40).read()
+                  im = Image.open(io.BytesIO(raw)).convert('RGB')
+                  im.thumbnail((800, 800), Image.LANCZOS)
+                  im.save(dst, 'JPEG', quality=82, optimize=True)
+                  ok += 1
+              except Exception as e:
+                  fail += 1
+                  print('FAIL', it['id'], it['url'], e)
+          print('ok', ok, 'fail', fail)
+          PY
+      - name: commit
+        run: |
+          git config user.name "ncc-catalog-bot"
+          git config user.email "ncc@mail.instinct.com"
+          git add img/mp
+          if git diff --cached --quiet; then echo "no changes"; else
+            git commit -m "catalog: صور كتالوج مشتل محفوظة عندنا (img/mp)"
+            git push
+          fi
