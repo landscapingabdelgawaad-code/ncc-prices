@@ -1,0 +1,7232 @@
+{
+ "section": "bellaplast",
+ "name": "بالا بلاست",
+ "name_en": "Bellaplast (Palaplast) irrigation supplies",
+ "currency": "EGP",
+ "generated": "2027-01-02",
+ "note": "الأسعار عند الطلب — لم تصل قائمة أسعار المورد بعد.",
+ "items": [
+  {
+   "id": 1,
+   "name": "بوابة دفن — Valve box",
+   "code": "3212",
+   "cat": "بوابات الدفن",
+   "prices": [
+    {
+     "code": "3212/0006",
+     "size": "6”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3212/0010",
+     "size": "10”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3212/0012",
+     "size": "12”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3212/0014",
+     "size": "14”-Jumbo",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "نقاط ذاتي التنظيم — AGRAPONIC SC/ND",
+   "code": "—",
+   "cat": "محابس الهواء",
+   "prices": [
+    {
+     "code": "",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "",
+     "size": "1/2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "نقاط ذاتي التنظيم — AGRAS SC/ND — ‘AGRAS - SC/ND’",
+   "code": "—",
+   "cat": "محابس الهواء",
+   "prices": [
+    {
+     "code": "",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "نقاط ذاتي التنظيم — AXIOS SC — ‘AXIOS - SC’",
+   "code": "3100",
+   "cat": "مؤقتات الري",
+   "prices": [
+    {
+     "code": "3100/6000",
+     "size": "WF-T",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "طقم نقاط ذاتي التنظيم (SET)",
+   "code": "3200",
+   "cat": "مؤقتات الري",
+   "prices": [
+    {
+     "code": "3200/0012",
+     "size": "DC-S",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "طقم نقاط ذاتي التنظيم — مانيفولد",
+   "code": "3002",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3002/0070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3002/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3002/0105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3002/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3002/0140",
+     "size": "140 Pink-Pink",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3002/0160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3002/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "نقاط ذاتي التنظيم — Self Compensating Drippers",
+   "code": "3003",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3003/0040",
+     "size": "40 Orange",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3003/0070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3003/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3003/0105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3003/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3003/0140",
+     "size": "140 Pink-Pink",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3003/0160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3003/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3003/0250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3003/0300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "مانيفولد توزيع نقاط — SET Distribution Manifold",
+   "code": "3005",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3005/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3005/0140",
+     "size": "140 Pink-Pink",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3005/0160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3005/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3005/0250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3005/0300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "نقاط ذاتي التنظيم — SC",
+   "code": "3006",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3006/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3006/0140",
+     "size": "140 Pink-Pink",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3006/0160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3006/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3006/0250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3006/0300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "نقاط متعدد المخارج — MEDOUSA SC — ‘MEDOUSA - SC’",
+   "code": "3010",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3010/9090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3010/1810",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3010/1820",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3010/2716",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3010/2730",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "نقاط ميكرو — Micro SC — ‘Micro - SC’",
+   "code": "3011",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3011/0250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3011/0300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3011/2716",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3011/2730",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "نقاط قابل للضبط — ARDAS — ‘ARDAS’",
+   "code": "3012",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3012/0060",
+     "size": "60 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3012/0070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3012/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3012/0105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3012/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3012/0140",
+     "size": "140 Pink-Pink",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3012/0160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3012/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "نقاط قابل للضبط — EVROS — ‘EVROS’",
+   "code": "3013",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3013/0040",
+     "size": "40 Orange",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3013/0070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3013/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3013/0105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3013/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3013/0160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3013/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3013/0250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "فقاعة — BUBBLER — ‘BUBBLER’",
+   "code": "3014",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3014/0040",
+     "size": "40 Orange",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3014/0070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3014/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3014/0105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3014/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "لاقط فقاعة — BUBBLER — ‘BUBBLER’ Emitting Spike",
+   "code": "3015",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3015/0050",
+     "size": "50 Orange",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3015/0070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3015/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3015/0105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3015/0140",
+     "size": "140 Pink-Pink",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3015/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "نقاط كرفوتو (On-line)",
+   "code": "3016",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3016/0160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3016/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3016/0250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3016/0300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3016/2716",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3016/2730",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "نقاط مع موزع — Diffuser — Dripper Diffuser",
+   "code": "3017",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3017/0040",
+     "size": "40 Orange",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3017/0060",
+     "size": "60 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3017/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3017/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3017/0160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "name": "نقاط كرفوتو — HYDRA",
+   "code": "3018",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3018/0040",
+     "size": "40 Orange",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3018/0060",
+     "size": "60 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3018/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3018/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3018/0160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "نقاط داخل الخرطوم — In-Line — In-Line Dripper",
+   "code": "3023",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3023/0070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3023/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3023/0105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3023/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "name": "نقاط مدمج ذاتي التنظيم — PE FC — PE FC-Self compensating",
+   "code": "3024",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3024/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3024/0105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3024/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "نقاط مدمج — PE Embodied — PE Embodied Dripper",
+   "code": "3025",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3025/0090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3025/0105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3025/0120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "نقاط مدمج — PE Embodied — PE Embodied Dripper",
+   "code": "3033",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3033/1006",
+     "size": "1X6,2lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3033/1007",
+     "size": "1X6,2lt/h On line indented-7",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3033/4006",
+     "size": "4X6,2lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3033/4007",
+     "size": "4X6,2lt/h On line indented-7",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3033/5006",
+     "size": "5X6,2lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3033/5007",
+     "size": "5X6,2lt/h On line indented-7",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3033/0006",
+     "size": "/ Female -6",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "خرطوم ميكروتيوب 3.2 — Microtube Dripper Hose 3,2",
+   "code": "3034",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3034/0606",
+     "size": "1,8-1,0 bar",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3034/0007",
+     "size": "1,8-1,0 bar",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "name": "لاقط نقاط 30°",
+   "code": "3035",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3035/0606",
+     "size": "0,6-0,4 bar",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "وصلة مانيفولد توزيع — (for Distribution Manifold & Dripper Hose",
+   "code": "3039",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3039/0001",
+     "size": "6x1 lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3039/0002",
+     "size": "6x2 lt/h",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "name": "لاقط دعم — Spike — Spike Supporting",
+   "code": "3040",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3040/0620",
+     "size": "6 - 6 x 20 PE",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "name": "رشاش — DELTA — Sprayer ‘DELTA’",
+   "code": "3048",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3048/1201",
+     "size": "½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3048/0600",
+     "size": "/8”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3048/0700",
+     "size": "/8”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3048/1200",
+     "size": "/8”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3048/0012",
+     "size": "/8”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "name": "رشاش — 2000 — Sprayer ‘2000’",
+   "code": "3050",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3050/0015",
+     "size": "15 50",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3050/0030",
+     "size": "30 50",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3050/0040",
+     "size": "40 50",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3050/0060",
+     "size": "60 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3050/0100",
+     "size": "100 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "name": "رشاش سوبر — Super Sprayer",
+   "code": "3051",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3051/0840",
+     "size": "8 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3051/1840",
+     "size": "8 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3051/0850",
+     "size": "8 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3051/1250",
+     "size": "12 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "name": "رشاش ثابت سبيشال — Pal Stable Special Sprayer",
+   "code": "3052",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3052/5050",
+     "size": "1 PVC Ø5X50cm",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3052/0000",
+     "size": "Black-Black",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "name": "رشاش",
+   "code": "3053",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3053/0008",
+     "size": "8 100 5000 A",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "name": "رشاش بزاوية — Pal Stable Angled",
+   "code": "3054",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3054/0006",
+     "size": "6 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3054/1006",
+     "size": "6 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3054/1008",
+     "size": "8 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "name": "رشاش بزاوية — روتور أزرق 180°",
+   "code": "3056",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3056/0612",
+     "size": "6 x 12 PE",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "name": "رشاش بزاوية — روتور أحمر 270°",
+   "code": "3057",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3057/0505",
+     "size": "1 5X5 PVC",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3057/0620",
+     "size": "6 x 20 PE",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "name": "مرشة ميكرو بصمام صغير — (micro-sprinklers with mini valve)",
+   "code": "3058",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3058/1006",
+     "size": "6 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3058/1008",
+     "size": "8 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "name": "مرشة ضباب — Mist Atomizer — Mist Atomizer",
+   "code": "3059",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3059/1004",
+     "size": "4 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3059/1006",
+     "size": "6 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3059/1008",
+     "size": "8 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3059/1010",
+     "size": "10 Black",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "name": "رشاش ضباب — Pal Mist — Pal Mist (Fogger)",
+   "code": "3064",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3064/0037",
+     "size": "3 - 4 - 5 - 6 -7",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "name": "رشاش ميني — Pal Mini — Pal Mini Sprayer",
+   "code": "3066",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3066/0004",
+     "size": "4 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3066/0005",
+     "size": "5 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3066/0006",
+     "size": "6 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "رشاش ميني — Pal Mini — Pal Mini Sprayer",
+   "code": "3068",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3068/0666",
+     "size": "6x6x6",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/1002",
+     "size": "2 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/1003",
+     "size": "3 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/1004",
+     "size": "4 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/1006",
+     "size": "6 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/1008",
+     "size": "8 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/0002",
+     "size": "2 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/0003",
+     "size": "3 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/0004",
+     "size": "4 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/0006",
+     "size": "6 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/0008",
+     "size": "8 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3068/0010",
+     "size": "10 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "رشاش ثابت — Pal Stable — Pal Stable Sprayer",
+   "code": "3085",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3085/0885",
+     "size": "85cm",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3085/0810",
+     "size": "100cm",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3085/1005",
+     "size": "50cm",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3085/1085",
+     "size": "85cm",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3085/1010",
+     "size": "100cm",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3085/1050",
+     "size": "500m",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "name": "رشاش ثابت",
+   "code": "3088",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3088/0002",
+     "size": "2 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3088/0004",
+     "size": "4 Light green",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "رشاش مشروم — Special Sprayer",
+   "code": "3089",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3089/1602",
+     "size": "16mm x 2lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3089/1604",
+     "size": "16mm x 4lt/h",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "name": "نوزل ثابت مائل Ø6 — Nozzle Ø6 Stable Angled",
+   "code": "3090",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3090/0000",
+     "size": "100 5000",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3090/0004",
+     "size": "4 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3090/0006",
+     "size": "6 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3090/0008",
+     "size": "8 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "رشاش أوميجا — Omega-S Jet — Omega-S Jet",
+   "code": "3091",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3091/0000",
+     "size": "0-70 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3091/0007",
+     "size": "0-70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3091/0070",
+     "size": "0-70 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3091/0100",
+     "size": "0-100 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "name": "رشاش أوميجا — Omega-CS Jet — Omega-CS Jet",
+   "code": "3092",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3092/0002",
+     "size": "2 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3092/0004",
+     "size": "4 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3092/0006",
+     "size": "6 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3092/0008",
+     "size": "8 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3092/0016",
+     "size": "16 Purple",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3092/0024",
+     "size": "24 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3092/0032",
+     "size": "32 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "name": "رشاش أوميجا — Omega-RS Jet — Omega-RS Jet",
+   "code": "3093",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3093/0150",
+     "size": "0-150 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "name": "رشاش سيليكون — Silicone Sprinkler",
+   "code": "3094",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3094/0248",
+     "size": "0-14 lt/h",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "name": "رشاش صدمي — ORFEAS — ‘ORFEAS’",
+   "code": "3098",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3098/0140",
+     "size": "0-140 Purple",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "name": "رشاش صدمي — Impact Sprinklers",
+   "code": "3101",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3101/0505",
+     "size": "5x5",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3101/0606",
+     "size": "6x6",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3101/0707",
+     "size": "7x7",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3101/0712",
+     "size": "7 x 12",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "name": "رشاش صدمي — AKTOR — ‘AKTOR’",
+   "code": "3109",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3109/0002",
+     "size": "2 Purple",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3109/0004",
+     "size": "4 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3109/0008",
+     "size": "8 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3109/0016",
+     "size": "16 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3109/0024",
+     "size": "24 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3109/0032",
+     "size": "32 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3109/2550",
+     "size": "2 Purple",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3109/4550",
+     "size": "4 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "name": "رشاش صدمي — PEGASUS SUPER — ‘PEGASUS SUPER’",
+   "code": "3110",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3110/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3110/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3110/0025",
+     "size": "25 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "name": "رشاش صدمي",
+   "code": "3111",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3111/0020",
+     "size": "8 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3111/0025",
+     "size": "8 x 25",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "name": "رشاش صدمي — IKAROS SUPER — Impact Sprinklers",
+   "code": "3112",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3112/1620",
+     "size": "16 - 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3112/0030",
+     "size": "16 - 20",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "name": "رشاش صدمي — DAEDALUS — ‘DAEDALUS’",
+   "code": "3113",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3113/0005",
+     "size": "1 Ø5 300",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3113/0003",
+     "size": "3 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3113/0004",
+     "size": "4 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "name": "نوزلات رشاشات ½\" — Nozzles for Sprinklers ½”",
+   "code": "3114",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3114/3015",
+     "size": "2 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3114/3040",
+     "size": "4 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "name": "رشاش صدمي — ERMIS — ‘ERMIS’",
+   "code": "3115",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3115/4550",
+     "size": "SET - ET",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3115/4005",
+     "size": "1 4",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3115/2005",
+     "size": "Outlets - 2",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3115/0444",
+     "size": "4x4x4",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3115/0666",
+     "size": "6x6x6",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "name": "رشاش صدمي — Impact Sprinklers",
+   "code": "3116",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3116/0404",
+     "size": "4xKx4",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "name": "رشاش صدمي — CRONOS — ‘CRONOS’",
+   "code": "3117",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3117/0404",
+     "size": "4x4",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3117/0606",
+     "size": "6x6",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "name": "رشاش صدمي — TITAN — ‘TITAN’",
+   "code": "3119",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3119/0182",
+     "size": "—",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "name": "نوزلات رشاشات 1\" — Nozzles for Sprinklers 1”",
+   "code": "3120",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3120/4181",
+     "size": "½” (super)",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3120/4182",
+     "size": "—",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3120/4183",
+     "size": "1” (super)",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "name": "حامل رشاش",
+   "code": "3127",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3127/0003",
+     "size": "100 30000",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "name": "حامل رشاش (ذكر - أنثى) — Stand (male - female)",
+   "code": "3195",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3195/0002",
+     "size": "2 Purple",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3195/0004",
+     "size": "4 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3195/0008",
+     "size": "8 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3195/0016",
+     "size": "16 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3195/0024",
+     "size": "24 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3195/0032",
+     "size": "32 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3195/2550",
+     "size": "2 Purple",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3195/4550",
+     "size": "4 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3195/1070",
+     "size": "0-70 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3195/2070",
+     "size": "0-70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "name": "حامل رشاش (ذكر - ذكر) — Stand (male - male)",
+   "code": "3196",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3196/1602",
+     "size": "16mm x 1,8lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3196/1604",
+     "size": "16mm x 3,4lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3196/2002",
+     "size": "20mm x 1,6lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3196/2004",
+     "size": "20mm x 3,4lt/h",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "name": "وصلة سن رشاش — thread",
+   "code": "3197",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3197/1602",
+     "size": "16mm x 2,0lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3197/1604",
+     "size": "16mm x 3,4lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3197/2002",
+     "size": "20mm x 1,8lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3197/2004",
+     "size": "20mm x 3,3lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3197/2008",
+     "size": "20mm x 7,4lt/h",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "name": "وصلة رشاش — connection",
+   "code": "3198",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3198/0002",
+     "size": "2 Purple",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3198/0004",
+     "size": "4 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3198/2550",
+     "size": "2 Purple",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3198/4550",
+     "size": "4 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "name": "وصلة رشاش ½\"",
+   "code": "3224",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3224/1200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3224/1250",
+     "size": "250 White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3224/1300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3224/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3224/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "name": "نوزل أنثى",
+   "code": "3225",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3225/6070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/6090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/6105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/6120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/6140",
+     "size": "140 Pink-Pink",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/6160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/6200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/6250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/6300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/0250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/0400",
+     "size": "400 Light green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3225/0500",
+     "size": "500 Purple",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "name": "نوزل أنثى",
+   "code": "3226",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3226/6070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/6090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/6105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/6120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/6140",
+     "size": "140 Pink-Pink",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/6160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/6200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/6250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/6300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/0200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/0250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/0300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/0400",
+     "size": "400 Light green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3226/0500",
+     "size": "500 Purple",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "name": "نوزل مرشات ميكرو — (for microsprinklers)",
+   "code": "3227",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3227/6070",
+     "size": "70 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3227/6090",
+     "size": "90 Green-Green",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3227/6105",
+     "size": "105 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3227/6120",
+     "size": "120 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3227/6140",
+     "size": "140 Pink-Pink",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3227/6160",
+     "size": "160 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3227/6200",
+     "size": "200 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3227/6250",
+     "size": "250 White-White",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3227/6300",
+     "size": "300 Olive-Olive",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "name": "ثقل خرطوم ميكرو Ø7 — Weight with microtube Ø7",
+   "code": "3305",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3305/1511",
+     "size": "½” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3305/1521",
+     "size": "3/4” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3305/1522",
+     "size": "200 A",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3305/1531",
+     "size": "1” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3305/1532",
+     "size": "1” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3305/3011",
+     "size": "½” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3305/3021",
+     "size": "3/4” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3305/3022",
+     "size": "3/4” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3305/3031",
+     "size": "1” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3305/3032",
+     "size": "1” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "name": "خرطوم ميكرو — (microtube - )",
+   "code": "3306",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3306/1511",
+     "size": "½” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3306/1522",
+     "size": "3/4” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3306/1533",
+     "size": "1” x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3306/3011",
+     "size": "½” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3306/3022",
+     "size": "3/4” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3306/3033",
+     "size": "1” x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3306/5022",
+     "size": "3/4” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3306/5033",
+     "size": "1” x 1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "name": "خرطوم ميكرو",
+   "code": "3307",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3307/6022",
+     "size": "3/4” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/6033",
+     "size": "1” x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/8011",
+     "size": "½” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/8022",
+     "size": "3/4” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/8033",
+     "size": "1” x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/1011",
+     "size": "½” x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/1022",
+     "size": "3/4” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/1033",
+     "size": "1” x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/1222",
+     "size": "3/4” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/1233",
+     "size": "1” x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/1522",
+     "size": "3/4” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3307/1533",
+     "size": "1” x 1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "name": "خرطوم ميكرو",
+   "code": "3401",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3401/2545",
+     "size": "1-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3401/4055",
+     "size": "2-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3401/4065",
+     "size": "3-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3401/4080",
+     "size": "No4-S",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "name": "وصلات ميكرو — Micro Fittings",
+   "code": "3402",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3402/0045",
+     "size": "1-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3402/0055",
+     "size": "2-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3402/0065",
+     "size": "3-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3402/0080",
+     "size": "No4-S",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "name": "سدادة فيش — Indented Plug",
+   "code": "3403",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3403/0045",
+     "size": "1-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3403/0055",
+     "size": "2-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3403/0065",
+     "size": "3-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3403/0080",
+     "size": "No4-S",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "name": "وصلة فيش مقللة — ndented Coupling",
+   "code": "3404",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3404/0045",
+     "size": "1-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3404/0055",
+     "size": "2-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3404/0065",
+     "size": "3-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3404/0080",
+     "size": "No4-S",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "name": "وصلات ميكرو",
+   "code": "3405",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3405/0045",
+     "size": "1-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3405/0055",
+     "size": "2-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3405/0065",
+     "size": "3-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3405/0080",
+     "size": "No4-S",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "name": "كوع ميني فيش — Mini Elbow Indented",
+   "code": "3412",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3412/6666",
+     "size": "6x6x6x6",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "name": "تي سناب — Tee Snap Fit",
+   "code": "3414",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3414/0001",
+     "size": "½”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "name": "وصلات ميكرو",
+   "code": "3415",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3415/0021",
+     "size": "½” x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "name": "وصلات ميكرو — Micro Fittings",
+   "code": "3416",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3416/0161",
+     "size": "½” x 16mm",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3416/0201",
+     "size": "½” x 20mm connection",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "name": "نوزل ذكر — Male Nozzle",
+   "code": "3418",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3418/0330",
+     "size": "1-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3418/0480",
+     "size": "2-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3418/0740",
+     "size": "3-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3418/1075",
+     "size": "No4-ST",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "name": "تي أنثى نوزل — Female Tee Nozzle",
+   "code": "3419",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3419/0330",
+     "size": "1-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3419/0480",
+     "size": "2-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3419/0740",
+     "size": "3-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3419/1075",
+     "size": "No4-ST",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "name": "وصلة — Joint",
+   "code": "3420",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3420/1570",
+     "size": "½” 1-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3420/1720",
+     "size": "½” 2-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3420/1020",
+     "size": "½” 3-ST",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "name": "منظم ضغط — Pressure Regulator",
+   "code": "3440",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3440/0330",
+     "size": "1-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3440/0480",
+     "size": "2-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3440/0740",
+     "size": "3-ST",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "name": "خطاف أرضي — Ground Hook",
+   "code": "3441",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3441/0200",
+     "size": "1-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3441/0330",
+     "size": "2-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3441/0480",
+     "size": "3-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3441/0740",
+     "size": "No4-ST",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "name": "خطاف تثبيت — Supporting Hook",
+   "code": "3442",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3442/1220",
+     "size": "½” 1-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3442/1570",
+     "size": "½” 2-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3442/1720",
+     "size": "½” 3-ST",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "name": "حامل تثبيت سبيشال — Special Supporting",
+   "code": "3443",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3443/0020",
+     "size": "2,0-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3443/0023",
+     "size": "2,3-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3443/0030",
+     "size": "3,0-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3443/0040",
+     "size": "4,0-ST",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3443/0050",
+     "size": "5,0-ST",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "name": "بطاقة أصص — Pot Label",
+   "code": "3538",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3538/0025",
+     "size": "25 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3538/0028",
+     "size": "28 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "name": "خرطوم تسخين صوب — Greenhouse Heating Tube",
+   "code": "3680",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3680/0252",
+     "size": "25 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3680/0282",
+     "size": "28 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "name": "وصلة ذكر",
+   "code": "3681",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3681/2525",
+     "size": "25 x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3681/2828",
+     "size": "28 x 28",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "name": "وصلة سريعة — Quick Coupling",
+   "code": "3685",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3685/0028",
+     "size": "28 x 28",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "name": "مباعد — Geopal — Spacer for Geopal",
+   "code": "3713",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3713/0010",
+     "size": "Small- 5,0 x 3,5",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3713/0020",
+     "size": "Large- 8,5 x 5,0",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "name": "كلبس صوب",
+   "code": "3801",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3801/0102",
+     "size": "PN7-PD1.0",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3801/0142",
+     "size": "PN7-PD1.4",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3801/0172",
+     "size": "PN7-PD1.7",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3801/0202",
+     "size": "PN7-PD2.0",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "name": "كلبس صوب ¾\" — 3/4” (super)",
+   "code": "3897",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "3897/1602",
+     "size": "16mm x 2,0lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3897/1604",
+     "size": "16mm x 4,0lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3897/2002",
+     "size": "20mm x 2,0lt/h",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3897/2004",
+     "size": "20mm x 4,0lt/h",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "name": "كلبس طماطم — Tomato Plant Clip",
+   "code": "4000",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "4000/0180",
+     "size": "1800 0 -115",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4000/0090",
+     "size": "900 0 -115",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "name": "خرامة بمستخرج — Punch with extractor",
+   "code": "4004",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "4004/0018",
+     "size": "18 50",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "name": "نقاط AGRAS / AGRAPONIC / AXIOS — a) Drippers “AGRAS”, “AGRAPONIC” & “AXIOS”",
+   "code": "4066",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "4066/0000",
+     "size": "16 - 20",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "name": "خرامة",
+   "code": "4069",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "4069/8004",
+     "size": "4 300",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4069/8006",
+     "size": "6 300",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4069/8008",
+     "size": "8 300",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4069/8010",
+     "size": "10 300",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4069/1603",
+     "size": "3 16-20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4069/1604",
+     "size": "4 16-20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4069/2503",
+     "size": "3 25-32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4069/2504",
+     "size": "4 25-32",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "name": "مؤقت ري — Stations",
+   "code": "4087",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "4087/0002",
+     "size": "2 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4087/0004",
+     "size": "4 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "name": "مؤقت ري — Stations",
+   "code": "4114",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "4114/0000",
+     "size": "White-White",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "name": "فلتر ديسك 2\"",
+   "code": "4196",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "4196/0100",
+     "size": "0-100 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "name": "فلتر ديسك — نظام فلترة",
+   "code": "4417",
+   "cat": "النقاطات والمرشات",
+   "prices": [
+    {
+     "code": "4417/3570",
+     "size": "1-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4417/3720",
+     "size": "2-S",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4417/3020",
+     "size": "3-S",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "name": "فلتر ديسك — نظام فلترة",
+   "code": "3372",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3372/0062",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3372/0082",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3372/0122",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3372/0043",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3372/0063",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3372/0083",
+     "size": "1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3372/0123",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "name": "هيدروسيكلون بلاستيك — Hydrocyclone (Plastic)",
+   "code": "3373",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3373/0122",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3373/0123",
+     "size": "1’’",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "name": "نظام فلترة كامل — رأس",
+   "code": "3382",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3382/0042",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3382/0062",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3382/0082",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3382/0122",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3382/0182",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3382/0043",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3382/0063",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3382/0083",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3382/0123",
+     "size": "1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3382/0153",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "name": "نظام فلترة كامل — رأس",
+   "code": "3383",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3383/0122",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3383/0123",
+     "size": "1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3383/0153",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "name": "فلتر ديسك 2\" سوبر — VVS SSS",
+   "code": "3384",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3384/0083",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3384/0123",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3384/0153",
+     "size": "1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3384/0183",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3384/0084",
+     "size": "11/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3384/0124",
+     "size": "11/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3384/0154",
+     "size": "11/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3384/0184",
+     "size": "11/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "name": "فلتر ديسك 2\" سوبر",
+   "code": "3385",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3385/0083",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3385/0123",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3385/0153",
+     "size": "1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3385/0183",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3385/0084",
+     "size": "11/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3385/0124",
+     "size": "11/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3385/0154",
+     "size": "11/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3385/0184",
+     "size": "11/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "name": "كارتريدج فلتر — Typhoon — Cartridges for Typhoon (disk)",
+   "code": "3386",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3386/0123",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3386/0154",
+     "size": "11/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "name": "فلتر شاشة 2\" — HYDRO — “HYDRO” - 2” & 2”S",
+   "code": "3387",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3387/0065",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3387/0085",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3387/0125",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3387/0155",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3387/0066",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3387/0086",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3387/0126",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3387/0156",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "name": "فلتر شاشة 3\" — HYDRO — Self-adjustable Hydrocyclonic (Screen)",
+   "code": "3388",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3388/0065",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3388/0085",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3388/0125",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3388/0155",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3388/0066",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3388/0086",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3388/0126",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3388/0156",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "name": "فلتر HYDRO / HYDRO-SPIN — Hydro & Hydro-Spin (screen)",
+   "code": "3390",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3390/0620",
+     "size": "1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/0820",
+     "size": "1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/1220",
+     "size": "1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/0425",
+     "size": "1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/0625",
+     "size": "1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/0825",
+     "size": "1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/1225",
+     "size": "1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/0432",
+     "size": "1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/0632",
+     "size": "1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/0832",
+     "size": "1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3390/1232",
+     "size": "1” x 32",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "name": "فلتر بوسيدون — شاشة",
+   "code": "3391",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3391/0625",
+     "size": "1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3391/0825",
+     "size": "1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3391/1225",
+     "size": "1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3391/0632",
+     "size": "1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3391/0832",
+     "size": "1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3391/1232",
+     "size": "1” x 32",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "name": "فلتر بوسيدون — شاشة — Self-adjustable Hydrocyclonic (Screen)",
+   "code": "3394",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3394/0125",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3394/0155",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3394/0126",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3394/0156",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "name": "فلتر بوسيدون — ديسك — Adjustable Hydrocyclonic (Disk)",
+   "code": "3395",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3395/2156",
+     "size": "2 x 2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/3156",
+     "size": "3 x 2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/2128",
+     "size": "2 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/3128",
+     "size": "3 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/4128",
+     "size": "4 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/5128",
+     "size": "5 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/6128",
+     "size": "6 x 3’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/2158",
+     "size": "2 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/3158",
+     "size": "3 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/4158",
+     "size": "4 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/5158",
+     "size": "5 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3395/6158",
+     "size": "6 x 3”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "name": "فلتر بوسيدون — ديسك",
+   "code": "3396",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3396/0126",
+     "size": "120-125 1J",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3396/0156",
+     "size": "155-95 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3396/5126",
+     "size": "120-125 1J",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3396/5156",
+     "size": "155-95 Yellow-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3396/0128",
+     "size": "120-125 1J",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3396/0158",
+     "size": "155-95 Yellow-Red",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "name": "فلتر بروتياس — ديسك",
+   "code": "3397",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3397/0126",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3397/0156",
+     "size": "155-95 Yellow-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3397/5126",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3397/5156",
+     "size": "155-95 Yellow-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3397/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3397/0158",
+     "size": "155-95 Yellow-Red",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "name": "فلتر بروتياس — شاشة",
+   "code": "3398",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3398/0046",
+     "size": "40-370 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0066",
+     "size": "60-250 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0086",
+     "size": "80-180 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0126",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0156",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0186",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/5046",
+     "size": "40-370 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/5066",
+     "size": "60-250 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/5086",
+     "size": "80-180 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/5126",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/5156",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/5186",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0048",
+     "size": "40-370 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0068",
+     "size": "60-250 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0088",
+     "size": "80-180 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0158",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3398/0188",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "name": "فلتر بروتياس — شاشة",
+   "code": "3399",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3399/0048",
+     "size": "40-370 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3399/0068",
+     "size": "60-250 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3399/0088",
+     "size": "80-180 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3399/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3399/0158",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3399/0188",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "name": "فلتر بروتياس — ديسك",
+   "code": "3400",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3400/0048",
+     "size": "40-370 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3400/0068",
+     "size": "60-250 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3400/0088",
+     "size": "80-180 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3400/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3400/0158",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3400/0188",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "name": "فلتر بروتياس — ديسك",
+   "code": "3407",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3407/0046",
+     "size": "40-370 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/0066",
+     "size": "60-250 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/0086",
+     "size": "80-180 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/0126",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/0156",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/0186",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/5046",
+     "size": "40-370 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/5066",
+     "size": "60-250 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/5086",
+     "size": "80-180 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/5126",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/5156",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/5186",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/0088",
+     "size": "80-180 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/0158",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3407/0188",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "name": "فلتر",
+   "code": "3408",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3408/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3408/0158",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3408/0188",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "name": "فلتر 1½\"-2\" — شاشة",
+   "code": "3409",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3409/0048",
+     "size": "40-370 Blue-Blue",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3409/0068",
+     "size": "60-250 Grey-Grey",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3409/0088",
+     "size": "80-180 Black-Black",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3409/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3409/0158",
+     "size": "150-100 Brown-Brown",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3409/0188",
+     "size": "180-80 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "name": "فلتر 1½\"-2\" — ديسك",
+   "code": "3421",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3421/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3421/0158",
+     "size": "155-95 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "name": "فلتر إنلاين صغير — ydrocyclonic In Line Filter",
+   "code": "3422",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3422/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "name": "فلتر",
+   "code": "3423",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3423/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3423/0158",
+     "size": "155-95 Yellow-Yellow",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "name": "فلتر — In-Line Special with Mini Valve",
+   "code": "3424",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3424/0128",
+     "size": "120-125 Red-Red",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3424/0158",
+     "size": "155-85 Yellow-Yellow 10-25 25-39 39-54 54-68",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 129,
+   "name": "فلتر إنلاين كبير",
+   "code": "3429",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3429/2068",
+     "size": "2 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/2088",
+     "size": "2 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/2128",
+     "size": "2 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/2158",
+     "size": "2 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/2188",
+     "size": "2 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/3068",
+     "size": "3 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/3088",
+     "size": "3 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/3128",
+     "size": "3 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/3158",
+     "size": "3 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/3188",
+     "size": "3 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/4068",
+     "size": "4 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/4088",
+     "size": "4 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/4128",
+     "size": "4 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/4158",
+     "size": "4 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3429/4188",
+     "size": "4 x 3”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "name": "فلتر إنلاين كبير",
+   "code": "3430",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3430/2128",
+     "size": "2 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3430/2158",
+     "size": "2 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3430/3128",
+     "size": "3 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3430/3158",
+     "size": "3 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3430/4128",
+     "size": "4 x 3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3430/4158",
+     "size": "4 x 3”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "name": "فلتر إنلاين",
+   "code": "3431",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3431/1208",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3431/1508",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "name": "فلتر إنلاين",
+   "code": "3432",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3432/1208",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3432/1508",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "name": "كوع فلتر — كبير — Elbow Large (screen)",
+   "code": "3476",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3476/1083",
+     "size": "16 x 1” x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/1123",
+     "size": "16 x 1” x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/2043",
+     "size": "20 x 1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/2063",
+     "size": "20 x 1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/2083",
+     "size": "20 x 1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/2123",
+     "size": "20 x 1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/3043",
+     "size": "25 x 1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/3063",
+     "size": "25 x 1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/3083",
+     "size": "25 x 1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/3123",
+     "size": "25 x 1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/4043",
+     "size": "32 x 1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/4063",
+     "size": "32 x 1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/4083",
+     "size": "32 x 1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3476/4123",
+     "size": "32 x 1” x 32",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "name": "كوع فلتر — كبير",
+   "code": "3481",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3481/7040",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7060",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7080",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7120",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7155",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7180",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7504",
+     "size": "2”-Super",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7506",
+     "size": "2”-Super",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7508",
+     "size": "2”-Super",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7512",
+     "size": "2”-Super",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7515",
+     "size": "2”-Super",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/7518",
+     "size": "2”-Super",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/8155",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/8180",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/3040",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/3060",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/3080",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/3120",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/3150",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/3180",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/9060",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/9080",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/9120",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/9155",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/9180",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/5060",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/5080",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/5120",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/5150",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/6060",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/6080",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/6120",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/6150",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/2120",
+     "size": "1”-11/4” 120-125",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/2150",
+     "size": "1”-11/4” 150-100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/2180",
+     "size": "1”-11/4” 180-80",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/1040",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/1060",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/1080",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/1120",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/1150",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/1180",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/0040",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/0060",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/0080",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3481/0120",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "name": "فلتر كبير",
+   "code": "3482",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3482/6155",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3482/5120",
+     "size": "2”-Super",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3482/8120",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3482/8155",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3482/2242",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3482/2542",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3482/1242",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3482/1542",
+     "size": "3/4”-1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "name": "فلتر كبير",
+   "code": "3483",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3483/1556",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3483/1208",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3483/1558",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3483/1209",
+     "size": "4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3483/1559",
+     "size": "4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "name": "فلتر كبير وصغير — Elbow Small (screen)",
+   "code": "3484",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3484/1205",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3484/1555",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3484/1206",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3484/1556",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "name": "فلتر كبير وصغير",
+   "code": "3486",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3486/2063",
+     "size": "20 x 1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/2083",
+     "size": "20 x 1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/2123",
+     "size": "20 x 1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/2153",
+     "size": "20 x 1” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/3043",
+     "size": "25 x 1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/3063",
+     "size": "25 x 1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/3083",
+     "size": "25 x 1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/3123",
+     "size": "25 x 1” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/4043",
+     "size": "32 x 1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/4063",
+     "size": "32 x 1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/4083",
+     "size": "32 x 1” x 32",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3486/4123",
+     "size": "32 x 1” x 32",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "name": "مقياس ضغط تفاضلي — Differential Pressure",
+   "code": "3587",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3587/0033",
+     "size": "1” x 1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "name": "رأس تسميد معدني — Fertigation Head (metallic)",
+   "code": "3925",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3925/1128",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3925/1158",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "name": "فلتر",
+   "code": "3928",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "3928/1068",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3928/1088",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3928/1128",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3928/1158",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3928/1188",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "name": "فلتر رمل — Sand Media Filter",
+   "code": "4722",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "4722/0006",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4722/0007",
+     "size": "2½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4722/0008",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "name": "حصى فلتر — Gravel",
+   "code": "6722",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "6722/0005",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6722/0010",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6722/0015",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6722/0020",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6722/0025",
+     "size": "2½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6722/0030",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6722/0040",
+     "size": "4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "name": "تانك سماد — Fertilizer Tank",
+   "code": "6725",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "6725/1115",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6725/1120",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6725/1125",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6725/0115",
+     "size": "3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6725/0120",
+     "size": "1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6725/0125",
+     "size": "1½”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "name": "موزع فلتر — Diffuser",
+   "code": "6726",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "6726/0006",
+     "size": "2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6726/0007",
+     "size": "2½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6726/0008",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6726/0009",
+     "size": "4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "name": "ألوان الفلاتر — (for metallic filters)",
+   "code": "6824",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "6824/0230",
+     "size": "3”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6824/0130",
+     "size": "3” / By-pass",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "name": "سيلة",
+   "code": "6921",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "6921/0090",
+     "size": "90 vertical",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "name": "سيلة — Clamp Holder for Drawer Saddle",
+   "code": "6931",
+   "cat": "الفلاتر",
+   "prices": [
+    {
+     "code": "6931/0100",
+     "size": "1,2 - 2,4",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "6931/1618",
+     "size": "0,3 - 1,2",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "name": "سيلة",
+   "code": "3200",
+   "cat": "السيلات",
+   "prices": [
+    {
+     "code": "3200/4050",
+     "size": "40 - 50",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3200/6311",
+     "size": "63 - 110",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "name": "وصلة — Special Indented Coupling",
+   "code": "3201",
+   "cat": "السيلات",
+   "prices": [
+    {
+     "code": "3201/0251",
+     "size": "25 X ½’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0321",
+     "size": "32 ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0322",
+     "size": "32 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0401",
+     "size": "40 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0402",
+     "size": "40 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0403",
+     "size": "40 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0501",
+     "size": "50 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0502",
+     "size": "50 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0503",
+     "size": "50 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0631",
+     "size": "63 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0632",
+     "size": "63 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0633",
+     "size": "63 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0751",
+     "size": "75 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0752",
+     "size": "75 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0753",
+     "size": "75 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0901",
+     "size": "90 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0902",
+     "size": "90 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/0903",
+     "size": "90 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/1101",
+     "size": "110 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/1102",
+     "size": "110 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3201/1103",
+     "size": "110 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "كوع — Indented Elbow",
+   "code": "3203",
+   "cat": "السيلات",
+   "prices": [
+    {
+     "code": "3203/0321",
+     "size": "32 X ½’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0322",
+     "size": "32 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0401",
+     "size": "40 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0402",
+     "size": "40 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0403",
+     "size": "40 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0501",
+     "size": "50 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0502",
+     "size": "50 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0503",
+     "size": "50 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0631",
+     "size": "63 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0632",
+     "size": "63 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0633",
+     "size": "63 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0635",
+     "size": "63 X 1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0751",
+     "size": "75 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0752",
+     "size": "75 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0753",
+     "size": "75 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0755",
+     "size": "75 X 1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0756",
+     "size": "75 2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0901",
+     "size": "90 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0902",
+     "size": "90 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0903",
+     "size": "90 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0905",
+     "size": "90 X 1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/0906",
+     "size": "90 2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1101",
+     "size": "110 X ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1102",
+     "size": "110 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1103",
+     "size": "110 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1105",
+     "size": "110 X 1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1106",
+     "size": "110 2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1252",
+     "size": "125 3/4’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1253",
+     "size": "125 X 1’’",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1255",
+     "size": "125 X 1½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1256",
+     "size": "125 2”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3203/1257",
+     "size": "125 X 2½”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "name": "وصلة — Indented Fittings",
+   "code": "3020",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3020/0000",
+     "size": "1/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3020/0001",
+     "size": "snap",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "name": "وصلة — Indented Coupling",
+   "code": "3021",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3021/0000",
+     "size": "female - 1/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "وصلة فيش مقللة — Reducing Indented Coupling",
+   "code": "3097",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3097/1616",
+     "size": "16 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3097/1818",
+     "size": "18 x 18",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3097/2016",
+     "size": "20 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3097/2020",
+     "size": "20 x 20",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "كوع — Indented Elbow",
+   "code": "3099",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3099/2021",
+     "size": "20 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3099/1616",
+     "size": "16 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3099/2020",
+     "size": "20 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3099/2525",
+     "size": "25 x 25",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "name": "نهاية — Indented Terminal",
+   "code": "3100",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3100/0012",
+     "size": "12 x 12 (mini)",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3100/1212",
+     "size": "12 x 12",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3100/1616",
+     "size": "16 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3100/1818",
+     "size": "18 x 18",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3100/2020",
+     "size": "20 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3100/2525",
+     "size": "25 x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3100/3232",
+     "size": "32 x 32",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "كوع — Elbow Indented Male Nipple",
+   "code": "3101",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3101/1612",
+     "size": "16 x 12",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3101/2012",
+     "size": "20 x 12",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3101/2016",
+     "size": "20 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3101/2516",
+     "size": "25 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3101/2520",
+     "size": "25 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3101/3225",
+     "size": "32 x 25",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "name": "كوع — Elbow Indented",
+   "code": "3102",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3102/1212",
+     "size": "12 x 12",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3102/1616",
+     "size": "16 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3102/2020",
+     "size": "20 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3102/2525",
+     "size": "25 x 25",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "name": "تي — Indented Tee",
+   "code": "3103",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3103/1212",
+     "size": "12 x 12 x 12",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3103/1616",
+     "size": "16 x 16 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3103/2020",
+     "size": "20 x 20 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3103/2525",
+     "size": "25 x 25 x 25",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "name": "تي — Indented Tee",
+   "code": "3104",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3104/1612",
+     "size": "16 x 12 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3104/2012",
+     "size": "20 x 12 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3104/2016",
+     "size": "20 x 16 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3104/2516",
+     "size": "25 x 16 x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3104/2520",
+     "size": "25 x 20 x 25",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "name": "تي — Tee Indented Male Nipple",
+   "code": "3105",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3105/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3105/0018",
+     "size": "18 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3105/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "name": "نيبل — Female Nipple",
+   "code": "3106",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3106/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3106/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3106/0025",
+     "size": "25 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3106/0032",
+     "size": "32 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "مأخذ — Offtake from HDPE & PVC pipes with 15mm drill",
+   "code": "3107",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3107/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3107/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "name": "بداية — Indented Starter",
+   "code": "3108",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3108/2021",
+     "size": "20 x 20",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "name": "مأخذ — Offtake Indented",
+   "code": "3121",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3121/0012",
+     "size": "12 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3121/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3121/0018",
+     "size": "18 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3121/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3121/0025",
+     "size": "25 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "name": "محول ذكر — Male Adaptor Indented",
+   "code": "3126",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3126/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3126/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3126/2016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3126/2020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "name": "نهاية غسيل — Indented Flushing End (with O-Ring)",
+   "code": "3130",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3130/0216",
+     "size": "16 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "name": "مولتي كوبلنج — Special Indented Multicoupling",
+   "code": "3131",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3131/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3131/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "name": "وصلة — Safety Coupling",
+   "code": "3132",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3132/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3132/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "name": "وصلة",
+   "code": "3133",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3133/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3133/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "name": "جروميت — Safety Grommet",
+   "code": "3135",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3135/0017",
+     "size": "17 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3135/0022",
+     "size": "22 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "name": "مأخذ — Offtake Safety",
+   "code": "3137",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3137/0717",
+     "size": "7 x 17",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3137/1017",
+     "size": "10 x 17",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "name": "مأخذ — Offtake Dripline (with rubber)",
+   "code": "3138",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3138/0172",
+     "size": "17 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "name": "مأخذ — Offtake Dripline",
+   "code": "3139",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3139/0017",
+     "size": "Tape - 17",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "name": "حلقتين — Double Rings",
+   "code": "3140",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3140/0017",
+     "size": "17 50",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "name": "جروميت — Grommet Dripline",
+   "code": "3141",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3141/0016",
+     "size": "16 100",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3141/0020",
+     "size": "20 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "name": "وصلة",
+   "code": "3142",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3142/0017",
+     "size": "17 50",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3142/0022",
+     "size": "22 100",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "name": "وصلة",
+   "code": "3143",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3143/2222",
+     "size": "22 x 22",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "name": "صامولة كوبلنج — Coupling Nut",
+   "code": "3144",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3144/2173",
+     "size": "17 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3144/3173",
+     "size": "17 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3144/4173",
+     "size": "17 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3144/5173",
+     "size": "17 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3144/6173",
+     "size": "17 x 1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "name": "مأخذ — Rubber Offtake",
+   "code": "3145",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3145/7223",
+     "size": "20 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/7323",
+     "size": "20 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/7423",
+     "size": "20 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/2163",
+     "size": "16 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/2203",
+     "size": "20 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/3163",
+     "size": "16 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/3203",
+     "size": "20 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/4163",
+     "size": "16 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/4203",
+     "size": "20 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/5163",
+     "size": "16 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/5203",
+     "size": "20 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/6163",
+     "size": "16 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3145/6203",
+     "size": "20 x 1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "name": "مقياس ضغط — Manometer",
+   "code": "3146",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3146/1617",
+     "size": "16 x 17",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3146/1817",
+     "size": "18 x 17",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3146/2017",
+     "size": "20 x 17",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3146/2022",
+     "size": "20 x 22",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "name": "وصلة — female - 1/4”",
+   "code": "3147",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3147/1716",
+     "size": "17 x 16 x 17",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "name": "مقياس ضغط — Manometer 1/4”",
+   "code": "3148",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3148/0017",
+     "size": "3/8” x 17",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3148/0117",
+     "size": "½” x 17",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3148/0217",
+     "size": "3/4” x 17",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3148/0222",
+     "size": "3/4” x 22",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "name": "وصلة — 3 Connections",
+   "code": "3149",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3149/0017",
+     "size": "17 50",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "name": "وصلة — Coupling Tape",
+   "code": "3180",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3180/0161",
+     "size": "16 x ½” x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3180/0162",
+     "size": "16 x 3/4” x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3180/0201",
+     "size": "20 x ½” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3180/0202",
+     "size": "20 x 3/4” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3180/0251",
+     "size": "25 x ½” x 25",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3180/0253",
+     "size": "25 x 1” x 25",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "name": "جروميت — Grommet Tape",
+   "code": "3181",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3181/0161",
+     "size": "16 x ½” x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3181/0162",
+     "size": "16 x 3/4” x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3181/0202",
+     "size": "20 x 3/4” x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3181/0203",
+     "size": "20 x 1” x 20",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "name": "مأخذ — Offtake Tape",
+   "code": "3182",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3182/1161",
+     "size": "Special - 16 x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3182/1162",
+     "size": "Special - 16 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3182/0201",
+     "size": "20 x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3182/0202",
+     "size": "20 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3182/0251",
+     "size": "25 x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3182/0252",
+     "size": "25 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3182/0253",
+     "size": "25 x 1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "name": "مأخذ — Offtake Tape (with Rubber)",
+   "code": "3183",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3183/0161",
+     "size": "16 x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3183/0162",
+     "size": "16 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3183/0201",
+     "size": "20 x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3183/0202",
+     "size": "20 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "name": "وصلة — Indented Coupling Tape",
+   "code": "3184",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3184/0172",
+     "size": "17 x 3/4” x 17",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "name": "بداية — Tape Starter",
+   "code": "3186",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3186/2017",
+     "size": "20 x 17 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3186/2517",
+     "size": "25 x 17 x 25",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 191,
+   "name": "نيبل — Nipple Tape",
+   "code": "3188",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3188/1717",
+     "size": "17 x 17 x 17",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "name": "نيبل — Nipple Tape",
+   "code": "3194",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3194/1717",
+     "size": "17 x 17",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "name": "كوع — Elbow Tape",
+   "code": "3199",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3199/2021",
+     "size": "20 x 20 x 20",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3199/1616",
+     "size": "16 x 16 x 16",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3199/2020",
+     "size": "20 x 20 x 20",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "name": "تي — Tee Tape",
+   "code": "3241",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3241/3162",
+     "size": "16*",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3241/3202",
+     "size": "20 50 1500 H",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "name": "وصلة",
+   "code": "3270",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3270/2002",
+     "size": "20 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3270/2502",
+     "size": "25 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3270/3202",
+     "size": "32 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "name": "تي — Tee Tape Indented",
+   "code": "3274",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3274/1602",
+     "size": "16 Indented",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3274/2002",
+     "size": "20 Indented",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3274/2502",
+     "size": "25 Indented",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "name": "نيبل — Male Nipple",
+   "code": "3275",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3275/1602",
+     "size": "16 Dripline",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3275/1702",
+     "size": "17 Drip Tape",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3275/2002",
+     "size": "20 Dripline",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "name": "تي — Tee Indented",
+   "code": "3321",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3321/1601",
+     "size": "16 x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3321/1602",
+     "size": "16 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3321/2001",
+     "size": "20 x ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3321/2002",
+     "size": "20 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3321/2502",
+     "size": "25 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3321/2503",
+     "size": "25 x 1”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3321/3202",
+     "size": "32 x 3/4”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3321/3203",
+     "size": "32 x 1”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "name": "وصلة — Female - 3/8”",
+   "code": "3510",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3510/0000",
+     "size": "Female - 3/8”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3510/0001",
+     "size": "Female - ½”",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3510/0002",
+     "size": "Female - 3/4”",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "name": "مأخذ — Offtake Layflat",
+   "code": "3543",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "3543/0016",
+     "size": "16 100 1600 H",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "3543/0020",
+     "size": "20 100 1300 H",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "name": "محبس هواء مزدوج الفعل (Double Effect) — Automatic Air Valve",
+   "code": "4006",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "4006/0006",
+     "size": "plain - 6 bar",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4006/0010",
+     "size": "plain - 10 bar",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4006/0016",
+     "size": "glycerine - 16 bar INOX",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4006/6010",
+     "size": "plain - 10 bar",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4006/6016",
+     "size": "plain - 16 bar",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "name": "محبس هواء أحادي الفعل (Kinetic) — Single Effect Air Valve",
+   "code": "4199",
+   "cat": "الوصلات",
+   "prices": [
+    {
+     "code": "4199/0002",
+     "size": "Rubber Offtake",
+     "unit": "قطعة",
+     "price": null
+    },
+    {
+     "code": "4199/0003",
+     "size": "Rubber Grommet",
+     "unit": "قطعة",
+     "price": null
+    }
+   ]
+  }
+ ],
+ "items_count": 202,
+ "prices_count": 934
+}
